@@ -1,15 +1,15 @@
 {
-  "geradoEm": "2026-12-19T11:01:46.440Z",
+  "geradoEm": "2026-12-19T15:50:09.957Z",
   "status": [
-    {
-      "nome": "Site oficial SPFC",
-      "ok": true,
-      "itens": 0
-    },
     {
       "nome": "Arquibancada Tricolor",
       "ok": true,
-      "itens": 6
+      "itens": 5
+    },
+    {
+      "nome": "Site oficial SPFC",
+      "ok": true,
+      "itens": 4
     },
     {
       "nome": "UOL Esporte (SPFC)",
@@ -19,12 +19,7 @@
     {
       "nome": "Imprensa geral (SPFC)",
       "ok": true,
-      "itens": 22
-    },
-    {
-      "nome": "ge (São Paulo)",
-      "ok": true,
-      "itens": 56
+      "itens": 18
     },
     {
       "nome": "Gazeta Esportiva (SPFC)",
@@ -32,9 +27,24 @@
       "itens": 100
     },
     {
+      "nome": "ge (São Paulo)",
+      "ok": false,
+      "erro": "HTTP 429"
+    },
+    {
       "nome": "Eder Traskini (ge)",
       "ok": true,
-      "itens": 1
+      "itens": 0
+    },
+    {
+      "nome": "Alexsander Vieira (Bolavip)",
+      "ok": true,
+      "itens": 5
+    },
+    {
+      "nome": "Giovanni Chacon (Jovem Pan)",
+      "ok": true,
+      "itens": 0
     },
     {
       "nome": "Alinne Fanelli (BandNews FM)",
@@ -42,49 +52,29 @@
       "itens": 0
     },
     {
-      "nome": "Alexsander Vieira (Bolavip)",
-      "ok": true,
-      "itens": 7
-    },
-    {
-      "nome": "Giovanni Chacon (Jovem Pan)",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
       "nome": "Eduardo Affonso (ESPN)",
-      "ok": false,
-      "erro": "HTTP 429"
+      "ok": true,
+      "itens": 0
     },
     {
-      "nome": "Gabriel Sá",
+      "nome": "Jovem Pan (SPFC)",
       "ok": true,
-      "itens": 7
+      "itens": 0
     },
     {
       "nome": "Bolavip (SPFC)",
       "ok": true,
-      "itens": 3
+      "itens": 4
     },
     {
       "nome": "ESPN Brasil (SPFC)",
       "ok": true,
-      "itens": 5
+      "itens": 4
     },
     {
-      "nome": "Jovem Pan (SPFC)",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
-      "nome": "ESPN (Brooke Pryor)",
+      "nome": "Gabriel Sá",
       "ok": true,
-      "itens": 7
-    },
-    {
-      "nome": "Behind the Steel Curtain",
-      "ok": true,
-      "itens": 10
+      "itens": 6
     },
     {
       "nome": "Steelers.com",
@@ -92,9 +82,9 @@
       "itens": 13
     },
     {
-      "nome": "PennLive (Nick Farabaugh)",
+      "nome": "Behind the Steel Curtain",
       "ok": true,
-      "itens": 22
+      "itens": 10
     },
     {
       "nome": "Steelers Depot",
@@ -102,19 +92,34 @@
       "itens": 20
     },
     {
+      "nome": "ESPN (Brooke Pryor)",
+      "ok": true,
+      "itens": 9
+    },
+    {
+      "nome": "PennLive (Nick Farabaugh)",
+      "ok": true,
+      "itens": 20
+    },
+    {
+      "nome": "Post-Gazette (Dulac, Fittipaldo, Carter)",
+      "ok": true,
+      "itens": 77
+    },
+    {
       "nome": "TribLive",
       "ok": true,
       "itens": 100
     },
     {
-      "nome": "Post-Gazette (Dulac, Fittipaldo, Carter)",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
       "nome": "Tênis",
       "ok": true,
-      "itens": 26
+      "itens": 19
+    },
+    {
+      "nome": "ge (Brasileirão)",
+      "ok": true,
+      "itens": 100
     },
     {
       "nome": "Imprensa americana",
@@ -124,17 +129,12 @@
     {
       "nome": "O Globo (Política)",
       "ok": true,
-      "itens": 20
+      "itens": 16
     },
     {
       "nome": "NBA",
       "ok": true,
       "itens": 100
-    },
-    {
-      "nome": "ge (Brasileirão)",
-      "ok": false,
-      "erro": "HTTP 429"
     },
     {
       "nome": "NFL",
@@ -149,37 +149,32 @@
     {
       "nome": "Valor Política",
       "ok": true,
-      "itens": 20
-    },
-    {
-      "nome": "Mundo e guerras",
-      "ok": true,
-      "itens": 98
+      "itens": 15
     },
     {
       "nome": "Reuters (World)",
       "ok": true,
-      "itens": 79
+      "itens": 73
     },
     {
-      "nome": "UOL (Política)",
-      "ok": false,
-      "erro": "HTTP 429"
+      "nome": "Mundo e guerras",
+      "ok": true,
+      "itens": 89
     },
     {
       "nome": "g1 Política",
       "ok": true,
-      "itens": 28
+      "itens": 22
+    },
+    {
+      "nome": "UOL (Política)",
+      "ok": true,
+      "itens": 100
     },
     {
       "nome": "g1 Mundo",
       "ok": true,
-      "itens": 21
-    },
-    {
-      "nome": "Pipeline (Valor)",
-      "ok": true,
-      "itens": 15
+      "itens": 16
     },
     {
       "nome": "Brazil Journal",
@@ -187,9 +182,14 @@
       "itens": 3
     },
     {
+      "nome": "Pipeline (Valor)",
+      "ok": true,
+      "itens": 11
+    },
+    {
       "nome": "g1 Eleições 2026",
       "ok": true,
-      "itens": 100
+      "itens": 48
     },
     {
       "nome": "Valor (geral)",
@@ -199,17 +199,17 @@
     {
       "nome": "Valor Brasil (macro)",
       "ok": true,
-      "itens": 20
+      "itens": 9
     },
     {
       "nome": "Valor Finanças",
       "ok": true,
-      "itens": 58
+      "itens": 38
     },
     {
       "nome": "Valor Empresas",
       "ok": true,
-      "itens": 53
+      "itens": 27
     },
     {
       "nome": "Valor Agronegócios",
@@ -217,14 +217,19 @@
       "itens": 0
     },
     {
-      "nome": "Mercado Brasil",
+      "nome": "Reuters (Markets)",
       "ok": true,
       "itens": 100
     },
     {
-      "nome": "Reuters (Markets)",
+      "nome": "Mercado Brasil",
+      "ok": false,
+      "erro": "HTTP 429"
+    },
+    {
+      "nome": "g1 Economia",
       "ok": true,
-      "itens": 100
+      "itens": 7
     },
     {
       "nome": "Valor Mundo",
@@ -232,19 +237,29 @@
       "itens": 18
     },
     {
-      "nome": "g1 Economia",
-      "ok": true,
-      "itens": 16
-    },
-    {
       "nome": "Valor (Varejo)",
       "ok": true,
       "itens": 1
     },
     {
+      "nome": "Pipeline (Varejo)",
+      "ok": true,
+      "itens": 2
+    },
+    {
+      "nome": "SuperHiper (ABRAS)",
+      "ok": true,
+      "itens": 4
+    },
+    {
       "nome": "Giro News",
       "ok": true,
-      "itens": 38
+      "itens": 13
+    },
+    {
+      "nome": "Supermarket News",
+      "ok": true,
+      "itens": 11
     },
     {
       "nome": "Varejo alimentar Brasil",
@@ -254,32 +269,17 @@
     {
       "nome": "g1 (supermercados e alimentos)",
       "ok": true,
-      "itens": 26
-    },
-    {
-      "nome": "Supermarket News",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
-      "nome": "Pipeline (Varejo)",
-      "ok": false,
-      "erro": "HTTP 429"
+      "itens": 19
     },
     {
       "nome": "Grocery world",
       "ok": true,
-      "itens": 34
+      "itens": 46
     },
     {
-      "nome": "SuperHiper (ABRAS)",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
-      "nome": "Nestlé",
+      "nome": "Reckitt",
       "ok": true,
-      "itens": 56
+      "itens": 5
     },
     {
       "nome": "Vestacy",
@@ -287,9 +287,9 @@
       "itens": 0
     },
     {
-      "nome": "Reckitt",
+      "nome": "Nestlé",
       "ok": true,
-      "itens": 4
+      "itens": 56
     },
     {
       "nome": "Reckitt (global)",
@@ -302,19 +302,19 @@
       "itens": 100
     },
     {
-      "nome": "Beiersdorf (global)",
-      "ok": true,
-      "itens": 30
-    },
-    {
       "nome": "Gomes da Costa",
       "ok": true,
       "itens": 5
     },
     {
       "nome": "Nivea",
-      "ok": false,
-      "erro": "HTTP 429"
+      "ok": true,
+      "itens": 39
+    },
+    {
+      "nome": "Beiersdorf (global)",
+      "ok": true,
+      "itens": 29
     },
     {
       "nome": "BIC",
@@ -337,14 +337,14 @@
       "itens": 54
     },
     {
-      "nome": "Haleon",
-      "ok": true,
-      "itens": 0
-    },
-    {
       "nome": "Condor",
       "ok": true,
       "itens": 1
+    },
+    {
+      "nome": "Haleon",
+      "ok": true,
+      "itens": 0
     },
     {
       "nome": "3M",
@@ -352,34 +352,39 @@
       "itens": 26
     },
     {
+      "nome": "3M (global)",
+      "ok": true,
+      "itens": 51
+    },
+    {
+      "nome": "Haleon (global)",
+      "ok": true,
+      "itens": 42
+    },
+    {
+      "nome": "Bracell",
+      "ok": true,
+      "itens": 25
+    },
+    {
       "nome": "Pronova",
       "ok": true,
       "itens": 0
     },
     {
-      "nome": "Bracell",
+      "nome": "Energizer (global)",
       "ok": true,
-      "itens": 26
+      "itens": 8
     },
     {
-      "nome": "Haleon (global)",
+      "nome": "Brown-Forman",
       "ok": true,
-      "itens": 43
-    },
-    {
-      "nome": "3M (global)",
-      "ok": true,
-      "itens": 52
+      "itens": 6
     },
     {
       "nome": "Energizer",
       "ok": true,
-      "itens": 57
-    },
-    {
-      "nome": "Energizer (global)",
-      "ok": false,
-      "erro": "HTTP 429"
+      "itens": 73
     },
     {
       "nome": "NotCo",
@@ -397,34 +402,63 @@
       "itens": 39
     },
     {
-      "nome": "Brown-Forman",
-      "ok": false,
-      "erro": "HTTP 429"
-    },
-    {
       "nome": "Ferrara (global)",
-      "ok": false,
-      "erro": "HTTP 429"
+      "ok": true,
+      "itens": 4
     }
   ],
   "porSecao": {
     "spfc": [
       {
-        "titulo": "COMEÇOU! TRIO DO PALMEIRAS VEM PRO SÃO PAULO E LUCAS MOURA DECIDE REDUZIR SALÁRIO",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORG9FRjA5ZF9vN3BwanNzMjg4THg5R2UxUHQ2MW1XVTFqVXlEUHVmMm5BTTdFU2JxUDNJYXdRQTBfZmhJRFg4akszRzE1R0l3c21HbEtfUGpqVll5Tldlcmw2V2lzbDJmVVNKaHY5S040M09MRFBhcE8wVkpyYk8yR0VzWDBQTXZha3pXdzlRd2NWamFuZHJ3NndnQWc2OG4yVnhnSDBTNXZUQmNQcW5RVlEtTUdLRkZZb18tYjRHZWNQN2s?oc=5",
-        "veiculo": "OneFootball",
+        "titulo": "Olten Ayres é escolhido para o Conselho de Administração do São Paulo",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYV9uTHhxd2FqbTdocFJRZS1VZHdoa1liN2RTTEY5NVlfaUF2RzVFY3Z2ZWktREQ0dHR1NUVrZktDd0xWblJRa2FrTi11MS1GS2lZUW9Sb25wNlFSTVZuRE11Q0htQlN1UW1zckE3aFgyV29zMHpuR003NTFzTUNJMF9XeEQ1MWJy?oc=5",
+        "veiculo": "Arquibancada Tricolor",
         "resumo": "",
-        "data": "2026-12-19T09:07:19.000Z",
+        "data": "2026-12-19T15:33:56.000Z",
         "secao": "spfc",
-        "fonte": "Alexsander Vieira (Bolavip)",
+        "fonte": "Arquibancada Tricolor",
         "lang": "pt",
-        "peso": 3,
+        "peso": 2,
         "setorista": true,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 17.470104938271604
+        "score": 15.92484899691358
+      },
+      {
+        "titulo": "Olten Ayres é indicado ao Conselho de Administração do São Paulo",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWtsbUFObzdKOEt5dkY3V212Mm1kUGtYSzgzUnl0cVFIVjRkTmxQVEN2bkxFWkY5VUh5dXFRZ0h5d1dMR3NEVkI2ektYdjdDWHQ1cFdneGM0OVNXWnI1MldEaTNud1RmRjNCVTd2YVlKc0cwSnViVjREM1l4RUs5emE5Tk9XMkVkOGtvVWNodDVVSGlFenA2cnR2MEFMOHVHbi1pdkRlUlRuM3Vs?oc=5",
+        "veiculo": "LANCE!",
+        "resumo": "",
+        "data": "2026-12-19T15:21:29.000Z",
+        "secao": "spfc",
+        "fonte": "Gabriel Sá",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": true,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.867210108024691
+      },
+      {
+        "titulo": "2026 - Página 8 de 131 - Home",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwYlo0MVllSnNkUmd4SktQTzlTSVJYRTRBdHA5SmIwRXVIRDNnazMzWHlnTUkzOGExbTdiZFdmT3h2S0d3d0p2UUktdHpubXlG?oc=5",
+        "veiculo": "Home - SPFC",
+        "resumo": "",
+        "data": "2026-12-19T14:09:24.000Z",
+        "secao": "spfc",
+        "fonte": "Site oficial SPFC",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.533490972222223
       },
       {
         "titulo": "DUAS CONTRATAÇÕES BOAS NO SÃO PAULO: MAIK E PATRICK APURADOS E TEMPERATURA REAL DOS NEGÓCIOS",
@@ -441,24 +475,41 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 16.641092592592592
+        "score": 15.305944675925925
       },
       {
-        "titulo": "MAIS UMA SAÍDA DECRETADA NO SÃO PAULO E ANDRÉ SILVA BUSCA NOVO TIME! SCOUT DE PALMEIRAS MELOU E MAIS",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdTY3aWVQSDJYM3pfSWxPQWJQOUFlUUZRUnNGTkdDaHVhN19XZG0zLVc0cUpkTEY0QkViRjUxS3g0MVVwWXN4b21jbkx1bGZSeThNVnRDLWgzY05rWHRGRFF4WnNVcWFWMng3X2NwQ1JiU1JNTjhORGVpWkxoX3RnM1VUY0RfZVlacHB4MklyblFXT2Y2SVRfeGdGSVNUUTVtbGNuTXB3ajlRR0RHZlpHUm40RlFpdE5sa1d3d2N2Q1JMbG41cy1TY2llbi1Pek4zT1hQQVgwZmlmeXJocGxibWxrVHBQOEZTV2JvVWFwTFViNnRmdXk5M2EtU29tZV9CeHBMNS1QMUt1cHp2Vnp6WmJtZHhKZw?oc=5",
-        "veiculo": "GZH",
+        "titulo": "Presidente do São Paulo fala sobre montagem do elenco para 2027",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ3BpR3cwT3ZYSTJxdHdLbHQ3NzZ4VzAxODlfNjJCYlE3bWdTZkJIeXFZY2NrWF92X0dYZ1JRZW9tU1Y3Uk0wRW8xRWF0X0Izb19TbDhoZ1NnNDcybU9BeERBUk1PVTI1SlZ2ZW9QbXF2d3E5SG15VDRyTzlSSHlLVjdkem5pcVNV?oc=5",
+        "veiculo": "Arquibancada Tricolor",
         "resumo": "",
-        "data": "2026-12-19T05:03:39.000Z",
+        "data": "2026-12-19T12:00:00.000Z",
         "secao": "spfc",
-        "fonte": "Alexsander Vieira (Bolavip)",
+        "fonte": "Arquibancada Tricolor",
         "lang": "pt",
-        "peso": 3,
+        "peso": 2,
         "setorista": true,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 16.34201851851852
+        "score": 14.934416898148147
+      },
+      {
+        "titulo": "Notícias - Home - SPFC",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVhlM2ZWVkdlR3RZOENGX21KZGpkQnhlMG5jbzZYNXU1cDY2UVFENkNVSzdEZld6R0J4MDlwa3MtdU9ER085Rjh2UFJLb1ZkZTc3Si0yaUppaUJIZzYtNUh0TWtoZVlxNGpQLUZaTksxVUlrQ2IwZEFhZlJxc2d3RXJyQzl1SGFhSFdUdTlZa3NWdw?oc=5",
+        "veiculo": "Home - SPFC",
+        "resumo": "",
+        "data": "2026-12-19T10:03:31.000Z",
+        "secao": "spfc",
+        "fonte": "Site oficial SPFC",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 14.395142206790124
       },
       {
         "titulo": "Veja números de Patrick, zagueiro do Novorizontino na mira do São Paulo",
@@ -475,7 +526,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 15.71400925925926
+        "score": 14.378861342592593
       },
       {
         "titulo": "Atacante do São Paulo recebe proposta da Europa e toma decisão",
@@ -492,7 +543,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 15.436231481481482
+        "score": 14.101083564814815
       },
       {
         "titulo": "MERCADO DA BOLA DO SÃO PAULO ESQUENTA - CENTRAL TRICOLOR AO VIVO",
@@ -509,7 +560,58 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 15.024117283950616
+        "score": 13.688969367283951
+      },
+      {
+        "titulo": "MAIS UMA SAÍDA DECRETADA NO SÃO PAULO E ANDRÉ SILVA BUSCA NOVO TIME! SCOUT DE PALMEIRAS MELOU E MAIS",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWmZtaWphbnZXSFBNYnQ4UzV0VkVKXzcwYm5zdTZ3T3JGSU1kd3ZONHhwc2VzTnZOWW1vSmtyMFhqN3g5MjQ4SzRKcktnWUVJcGZEV3Vtejdma01BTXQxb2ZtWV9lQ182b0V2cVlJSTBXZ1FpWHdaYTZNU0MwWmFEQjZ6Z0JWS3dOWk1xajhKNkZ2Vmt6R0VaNHctTjhXNlBoc2NHZDZqZUp3TTVid0paSEtGRnQ2WDdwd0ZjQkt1VzFqT3N6UlVUX241QjlscW5qY3VaQzBmV1Y?oc=5",
+        "veiculo": "OneFootball",
+        "resumo": "",
+        "data": "2026-12-19T00:07:10.000Z",
+        "secao": "spfc",
+        "fonte": "Alexsander Vieira (Bolavip)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": true,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.634262577160493
+      },
+      {
+        "titulo": "2026 - Home - SPFC",
+        "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMnJLZ0p4UGFvV2NQQU9BN2s5Z2tFdkMtZGpta1lQeGczLUR3STM5Y2pTaXE3aGg5cWhIVlFsUWNxT3k4UDhR?oc=5",
+        "veiculo": "Home - SPFC",
+        "resumo": "",
+        "data": "2026-12-19T06:28:00.000Z",
+        "secao": "spfc",
+        "fonte": "Site oficial SPFC",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.39737986111111
+      },
+      {
+        "titulo": "Marcelo Portugal dá primeiro passo para mudar as finanças do São Paulo; veja o plano para 2027",
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNNTRsWkEyMl9wUEU3WHVuMlZYelpuU2hFMG8taHc2YnBsTmo0aDdiOFFuSUhOV2FQZlJv?oc=5",
+        "veiculo": "Howl.link",
+        "resumo": "",
+        "data": "2026-12-19T14:30:59.000Z",
+        "secao": "spfc",
+        "fonte": "Imprensa geral (SPFC)",
+        "lang": "pt",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.633413811728396
       },
       {
         "titulo": "Petros faz revelação sobre o São Paulo de 2017: \"Existia uma força-tarefa para o time ser rebaixado\"",
@@ -526,7 +628,24 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.658453703703703
+        "score": 11.323305787037036
+      },
+      {
+        "titulo": "Atacante deve deixar o São Paulo na reformulação para 2027",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1daZUNnaVBYM09UdUtMd2Y0TkZLdzF4aFVPeVQtT2xMTm1ncGd6bi03Z2FXSmQ5QzkxNDQ0QlVDQXphX3cwTU1PU2pNZkxHMkRyREZwc2JBUjM0Rjc3SWhfYUlDVHAxbGtkdUV5UktPZWtZb28wRDl0a2dVVVl0RDBtNXlNWEpJSTY1UXVB?oc=5",
+        "veiculo": "Blog do São Paulo",
+        "resumo": "",
+        "data": "2026-12-19T12:20:00.000Z",
+        "secao": "spfc",
+        "fonte": "Imprensa geral (SPFC)",
+        "lang": "pt",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.02700949074074
       },
       {
         "titulo": "STJ rejeita pedido da defesa de Julio Casares e mantém apuração policial envolvendo o São Paulo",
@@ -543,135 +662,33 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.102898148148148
-      },
+        "score": 10.767750231481482
+      }
+    ],
+    "steelers": [
       {
-        "titulo": "Gustavo Santana desperta interesse de clube italiano",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQTFYalVmLU5iaWNOc3E5dG1icUFERHY0UGdkajkyWWRDcW5JOTZ2X1FYaFU2elZUa1JEZDhGeWxidlJVMlpHc3laLXpjbEh5ZzVwclltVzhLam43YVpHZTVwdzlpQlhmdmRQYkRmTDF5MU5HZ0FqNExoeGZ5bVlYTm9QS25DNDQz?oc=5",
-        "veiculo": "SPFC.net",
+        "titulo": "Will Antonio Brown’s record run with the Steelers be enough to get him into the Hall of Fame?",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkpwS3cxOVhwZzhuNTRaeWxYTkdnQmZyUXRxUHhNVjRjdk1ySUVzdGxaeTR0WS1LUmtzd09pOFBjMkJuSWJlYkNFcmpSYWJtLW9kUDZTdG9MZVdDWk45MzhQN0FyeU1JNUF5SnRpaGFGUHBpdjFoOGpxM2VBM1A3cE4yWW0zZE9oTEo2cjd0NEJ1TmdOYllPM2pjY08yNEJR?oc=5",
+        "veiculo": "Pittsburgh Post-Gazette",
         "resumo": "",
-        "data": "2026-12-18T20:10:00.000Z",
-        "secao": "spfc",
-        "fonte": "Gabriel Sá",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.871416666666667
-      },
-      {
-        "titulo": "Presidente do São Paulo admite possibilidade de reapresentação com reforços",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeE00U3R3VUUzS1AzTDZJRC1PQ3JpcTB4ZGw3ajIyYXFPcHIyZnB5dHAwX3RCRkRRYXM3Z3pMTU43bjBpem1FRzlDQ3NLOEhNRTZCTHkzRGVCVWtNVlF4Y20zTGFydmpPSFNFbk80NEFrTGpXeXJzWmw3U0FBSmpxblkzYXZEYldtV1dwSk1vNmNmdFVod2FKWkhiOHNrNkJLNDRDN3BSU3IzdEZSUWRhbUhaZjJuUQ?oc=5",
-        "veiculo": "LANCE!",
-        "resumo": "",
-        "data": "2026-12-18T19:32:12.000Z",
-        "secao": "spfc",
-        "fonte": "Gabriel Sá",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.696416666666666
-      },
-      {
-        "titulo": "Transição no São Paulo: o que Marcelo Portugal Gouvêa já pode fazer e o que ainda depende da posse",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1VIWXVsWmE0VWFLRXc1ajZDbVNXMHBYRXdVb1Y2Q0VxSEtMWG50THJwWThneThYSUtWcGc5Mll0VW1VTThWb2FYem1VZXpsc1pQQkRjRkhvaEcyLUlnT0tDVGZZcUw2b1FYZy1VbGNZczZucWszcXZhWS1rdEJoTnlFNEJYanJDUmNKNGFWR1hFZw?oc=5",
-        "veiculo": "Blog do São Paulo",
-        "resumo": "",
-        "data": "2026-12-18T12:20:00.000Z",
-        "secao": "spfc",
-        "fonte": "Eder Traskini (ge)",
-        "lang": "pt",
+        "data": "2026-12-19T12:00:00.000Z",
+        "secao": "steelers",
+        "fonte": "Post-Gazette (Dulac, Fittipaldo, Carter)",
+        "lang": "en",
         "peso": 3,
         "setorista": true,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 11.695490740740741
+        "score": 16.934416898148147
       },
       {
-        "titulo": "Jogador do São Paulo é procurado por clube italiano e define prioridade",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVZqU3dROFZDQml6Vlo5OUVJZXIweTdtVjF1eVpEcEVlYTdMY2poM0NTbThJVWhudS13Zjd6X29DZ0dpSEZxNlZLOGNWOUl5MnNMb3RfbVJSSXF6X0RoRndTdmQ4aWliMFFhZFJ6WGRJVzQwRmlXeGVQS1h6a0E2LQ?oc=5",
-        "veiculo": "Nação Tricolor",
-        "resumo": "",
-        "data": "2026-12-18T18:57:00.000Z",
-        "secao": "spfc",
-        "fonte": "Gabriel Sá",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.533453703703703
-      },
-      {
-        "titulo": "São Paulo encaminha previsão orçamentária de 2027 para análise do Conselho de Administração",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lQUxrMXBnM295WXNCVWFKemV2TW54bHJEbmRFRHZjdUVKWWROUkRBelI3alBkcW1QbVdWVnozeEtFWUUyby0zSGxJb0VzMXozQ1VWVXRGS0djYWRVNU1jRDNVbVFXWUc4MUpPZjBuNFJZc2Rxd0prd3RaalBGdw?oc=5",
-        "veiculo": "Arquibancada Tricolor",
-        "resumo": "",
-        "data": "2026-12-18T18:00:00.000Z",
-        "secao": "spfc",
-        "fonte": "Arquibancada Tricolor",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.269564814814814
-      },
-      {
-        "titulo": "Lateral do São Paulo celebra convocação para o Sul-Americano sub-20: “Estou motivado”",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUprcTlrZ19UMWlVZVVibTFlY0NfWTNIQThEUTgyd3ZtaEk1MkhRVUVNWGI1ZE9yVjUtbEFCdndoSG5nYTFYaXpMN01PT0ZlZUJRZDZ0czd2TXEzaTB5X0o0dTdrNjhXZ1Z3S2lOakJWMHhoZkhZZklxcUROaDA1OGtCbUk2WElELW1ZVC04cVh3c0tnS1N2cE44QTFSakHSAaQBQVVfeXFMTl82OEFKaE5xSnJMVnRTM1hIaGFZQmFEOFViSHoxSm9vWXcycmV4WGREZHdMOFowYVBJeU5IdzlJQk5UMkoxckp0eFhfRXZZTGRaT2Y0QXJ0dU80eVhRekZtbFBhLXJ0WWJEUXlBd1NTclQtajNvSDJtcHZVcnZkVmdmei1udHMyWExFT244b3E5SWNQcnZXQ0pRUUZYQk5ta3Q0RVA?oc=5",
-        "veiculo": "Gazeta Esportiva",
-        "resumo": "",
-        "data": "2026-12-18T15:36:00.000Z",
-        "secao": "spfc",
-        "fonte": "Gazeta Esportiva (SPFC)",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.602898148148148
-      },
-      {
-        "titulo": "SÃO PAULO FAZ PROPOSTA POR ZAGUEIRO CAMPEÃO DA SÉRIE B! 🔴⚪⚫ Após a sondagem inicial, o São Paulo avançou nas negociações e enviou uma proposta pela contratação de Patrick, zagueiro do Novorizontino. Canhoto, de 27 anos, o defensor f",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4WjROM0ppUG1aeWh1Umt3SWVnSjZCNndpSExaYjhybkRCU3NMM2tmTEZSbFBHQ1JCMFk0TExzcGRKX0hUNGFiQ1h6cDN5Nk9uOXc?oc=5",
-        "veiculo": "Instagram",
-        "resumo": "",
-        "data": "2026-12-18T15:17:13.000Z",
-        "secao": "spfc",
-        "fonte": "Gabriel Sá",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.515938271604938
-      }
-    ],
-    "steelers": [
-      {
-        "titulo": "Community Corner: Sharing the holiday spirit",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SbG15dTZaVDFsQ2EtdlZzNGt3ODM3bFRCVFVGS2Jvd2d4NmVLamtZYXJPUFJ0ZmNkTFRqc0ZJRTF0T1FvTXgyVE5nMXdEUktHdEhqREQxM2xma19RVmxwMTROMTVrbmxYRnpCeGpkeVk?oc=5",
+        "titulo": "Four-Down Territory: Behind the linebackers",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTWTh5QXNpLTR6N1ZWUDYxMEJwS3ZFZDJZcTlwYUZwNEtuQXJIemZtNzRCbG5DQnFkVmZrWWRHdWM0cG0wT19jdEo3NTUzWDBSY3FWTllEb2dmdUlHNjVnQUJ6aFBSMWY4b000ZG9LTlpZV3BPZmRLcU9oRi0?oc=5",
         "veiculo": "Steelers.com",
         "resumo": "",
-        "data": "2026-12-19T10:24:32.000Z",
+        "data": "2026-12-19T14:04:49.000Z",
         "secao": "steelers",
         "fonte": "Steelers.com",
         "lang": "en",
@@ -681,7 +698,24 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 15.827589506172838
+        "score": 15.512271836419753
+      },
+      {
+        "titulo": "WATCH: Key to the Game - Week 15 vs Baltimore Ravens",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajhxdjNucGZPbnY1YUVLZl9DZzdtUVRZZUd4SHh0UUtuNXZGSFEwRTRMTjA2OXA5Z2c0bUJoTUVWaXozUFhncGRsc0JzaHowSVR0X2lQUkZQdzNkbGFLYU5kajZUSWVMU21DUWhZZEo3N2tTMGFiZ2E2akpkaEt1ZHpYbm03UTg?oc=5",
+        "veiculo": "Steelers.com",
+        "resumo": "",
+        "data": "2026-12-19T13:05:53.000Z",
+        "secao": "steelers",
+        "fonte": "Steelers.com",
+        "lang": "en",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.239432330246913
       },
       {
         "titulo": "Steelers' Jack Sawyer: Won't be available vs. Ravens",
@@ -698,7 +732,41 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 15.572111111111113
+        "score": 14.236963194444446
+      },
+      {
+        "titulo": "Steelers' Donte Kent: Not ready for activation from IR",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDRqWVV4NEF2a3FNbS10M2lrZkJPQWtOdEtickMyOEM3cThRNmhQTExZTkljcnZEZTh0RnBheFB5MDhhd3A4dTc2QXNSdUxwZHlMM1dsb2FLZTVaWFh6RWVmMDlESmJzTEFWZnhTV1BIbk5tT25VUUl4TjVjRVJrVzdEX0xlbmhwMWM1STVpYkItRXFHR0w2Ym1SR3lfaTVWcHJ3?oc=5",
+        "veiculo": "CBS Sports",
+        "resumo": "",
+        "data": "2026-12-19T02:17:14.000Z",
+        "secao": "steelers",
+        "fonte": "ESPN (Brooke Pryor)",
+        "lang": "en",
+        "peso": 3,
+        "setorista": true,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 14.236423070987655
+      },
+      {
+        "titulo": "Steelers' Sean Murphy-Bunting: Won't play against Baltimore",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVZLRDRrTXpadDc4WjAzc3ZVeXZUWWdCX0tRWFc2bEVrRW1wSDFpTEdNSGFzU3pFX3FNNE5fRWFTYVIzdUNFeU9Xbmp3VHFIYVl5UGNOV3gteVVMTGtwYVJxMHp4aC1BNk5lUlJlZmkzdmt0eXRoLVp4dTVjeDFIYld2aVUtX1pReERtLVJYZk9vaTBqYTR5QVcwT2h2TmltckhQbFJoZ0U?oc=5",
+        "veiculo": "CBS Sports",
+        "resumo": "",
+        "data": "2026-12-19T02:13:28.000Z",
+        "secao": "steelers",
+        "fonte": "ESPN (Brooke Pryor)",
+        "lang": "en",
+        "peso": 3,
+        "setorista": true,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 14.218984799382717
       },
       {
         "titulo": "What has gone wrong with the Steelers offense?",
@@ -715,7 +783,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.668870370370371
+        "score": 13.333722453703704
       },
       {
         "titulo": "AFC Wild Card - TBD at Pittsburgh Steelers Parking (Date TBD) (If Necessary)",
@@ -732,7 +800,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.356833333333334
+        "score": 13.021685416666667
       },
       {
         "titulo": "Steelers final injury report: Leading points scorer Chris Boswell could be sidelined vs. Ravens",
@@ -749,7 +817,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.096185185185185
+        "score": 12.761037268518518
       },
       {
         "titulo": "Steelers' Will Howard Finally Getting Real QB Reps In Intriguing Practice Shift",
@@ -766,7 +834,24 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.069333333333333
+        "score": 12.734185416666666
+      },
+      {
+        "titulo": "The Steelers sign kicker Michael Badgley in case Chris Boswell misses Sunday’s game against the Ravens",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjVOV3dLdlZrTUM0eVJ4MkVGd2hOUC15d1doQjVod0tPem92Y0VHb19xS0ZFdmozb2ltMzlfVGRVOXIwMlo5bExtTDktNWRPeFFCR0Zpb0dhUGtDNnlqM2R5Wmp2LVBEa0Z6MHBNa2RpYjc1N2pvSTVURmMxZ0xjRFdVVVpSTUdPcmNoU0hpbnZYZjl5RlhFWlNCT2ZXenRZVWotWm9EczlQZFZTT2JHNA?oc=5",
+        "veiculo": "Pittsburgh Post-Gazette",
+        "resumo": "",
+        "data": "2026-12-18T20:31:00.000Z",
+        "secao": "steelers",
+        "fonte": "Post-Gazette (Dulac, Fittipaldo, Carter)",
+        "lang": "en",
+        "peso": 3,
+        "setorista": true,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 12.633490972222223
       },
       {
         "titulo": "Steelers' Chris Boswell: Questionable for Week 15",
@@ -783,99 +868,48 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.926972222222222
+        "score": 12.591824305555555
       },
       {
-        "titulo": "Steelers look to ramp up pressure on opposing QBs as sack totals dwindle",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkU4cHhYaEtLS21ZWEl6R2E3a2pyckhyMUtiV3V3RS1GbmlsTzVHTFJwd0RPdzRpNFdiZWd2cDVKajIzc0xRMFF6cUJyVTN1cmZKODU3dXNFcFR2WDlCQVJXMXRoMVh6X0FuMDVnMmtKZm9GYmtPYU1sN2ZzTkJQTk1XbzNsM1pkakhuczc2N0U3dmVPOUMwSDlhY0pDMjVKSlRr?oc=5",
-        "veiculo": "TribLIVE.com",
-        "resumo": "",
-        "data": "2026-12-19T01:19:41.000Z",
+        "titulo": "Study: How Do The Steelers Stack Up In The AFC North?",
+        "link": "https://steelersdepot.com/2026/12/study-how-do-the-steelers-stack-up-in-the-afc-north/",
+        "veiculo": "Steelers Depot",
+        "resumo": "Today, let’s look at some important datapoints, focusing on the AFC North and Pittsburgh Steelers. Both Steelers-Ravens matchups remain, and most of the division’s teams have similar records through Week 14. This illustrates my last point, with…",
+        "data": "2026-12-19T15:30:06.000Z",
         "secao": "steelers",
-        "fonte": "TribLive",
+        "fonte": "Steelers Depot",
         "lang": "en",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.305135802469136
-      },
-      {
-        "titulo": "Pittsburgh Steelers sign new kicker after star goes down with injury",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUlPNmlHUXVBem5tUjhuNXlzMU1Tb0dPRnFvMGl4U1lqaGkyUnptRFZtZFpsS29OUnp3ZkhHTU83c1doTDlob0pHaDBzdW5EUnNSUkYwVHlkQWNSWGF1ZHRXczJMSkx4QnMyV0pwQU8wenhSNU1TOVFjYWVIY0Y2OGFEdWZhbVhJandtbUJoM3ZMQ3dFY2NFX25yQ3U3VmRyU0ZHVWNTVXpJTkN5c2JaSFBKTk5oUQ?oc=5",
-        "veiculo": "PennLive.com",
-        "resumo": "",
-        "data": "2026-12-19T00:57:00.000Z",
-        "secao": "steelers",
-        "fonte": "PennLive (Nick Farabaugh)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.200120370370371
-      },
-      {
-        "titulo": "Steelers 4 Downs: Team on 8-game losing streak is up next. History suggests that’s been a problem",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSkdwdXF0d1NoaU5ISy1vNXhvTHZxNVdXbUVfOVR2azNyOHJjV2dfVWxWVC1ZUDZPSzFJZFJ6TWF3U2JrdHJHa0lvQnZjZ0tLVm54VHJqdHNPcmE5NXM3bXZoUU5WaF9NNXdHVWh4eE1jbHpCZG9OendmRFAxdjZ3eEpyaDZjbjktQzdkc0ZpVjZLWXdCTUJQUmlFa3hQRlpxX1FFb2lpckhlZ0Jtc05KM1FJaGZKR1hudW82VUE2aWI?oc=5",
-        "veiculo": "TribLIVE.com",
-        "resumo": "",
-        "data": "2026-12-19T00:23:53.000Z",
-        "secao": "steelers",
-        "fonte": "TribLive",
-        "lang": "en",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.046802469135802
-      },
-      {
-        "titulo": "Kicker Chris Boswell listed as questionable to play Sunday, Steelers sign potential replacement",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjJ0cmxnbTdFSkQ0Q0pwZUtpX2pfbmJfOWRGUHg4TVhSMTlsZE9LM29zZ3l0ZHFpcWY2c0FsdC1mYVhMQXotMWQwZlZhZXpTMTZoNm5ESDg5a0VoMlBtMWdtRHpjdklwZXFaZTl2S05yWXcwWHNOenJiNGQzRGZESHlWck9ZRFFXd1pwWnZiSkRNUWQ2NDVxbmd6RUoxNTYtdnc?oc=5",
-        "veiculo": "TribLIVE.com",
-        "resumo": "",
-        "data": "2026-12-19T00:19:46.000Z",
-        "secao": "steelers",
-        "fonte": "TribLive",
-        "lang": "en",
-        "peso": 2,
-        "setorista": true,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.027743827160494
-      },
-      {
-        "titulo": "Pittsburgh Steelers vs. Baltimore Ravens 12/20/26 Personalized Ticket of the Game",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NcUJ3cnFWdXNsUVJzODROTFBSYkxid25rODNaelVHdk8zSDJqRnZiSGJaNFdsZm1sUFluZHVZWHljX0NxcjBLVUctdGZia0p5YmFERnhuOWZyLW1aSWJVdGU3YnVzdXFIM09zejVwSWp3ZHhhel9Vdw?oc=5",
-        "veiculo": "The Steelers Pro Shop",
-        "resumo": "",
-        "data": "2026-12-18T23:47:23.000Z",
-        "secao": "steelers",
-        "fonte": "Steelers.com",
-        "lang": "en",
-        "peso": 3,
+        "peso": 1,
         "setorista": false,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.87782098765432
+        "score": 12.407102083333333
       },
       {
-        "titulo": "Steelers' DK Metcalf Sounds Off With 'Shame On You' Over Travis Hunter Question",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONFNXTHliNm4tTzZCWkdZNDdRcE1YZ3dXSEJSMXFSVTFNWXgxWkpuTUJpMDhUYWsxNnc4T0FCQjBheDdzWHZVUkJyTU8xWXFBSTdHQk9KVW0ycEp3SDl1eS1rQTA5am5aOHBKRmVlSGFjT0hBT2diODFscHRDc1AyN3VYUlJpQzk2TElXblF3?oc=5",
-        "veiculo": "Steeler Nation",
+        "titulo": "Carney: Four Key Matchups In Steelers-Ravens",
+        "link": "https://steelersdepot.com/2026/12/carney-four-key-matchups-in-steelers-ravens-3/",
+        "veiculo": "Steelers Depot",
+        "resumo": "A few months ago, this edition of the Pittsburgh Steelers-Baltimore Ravens rivalry was expected to have serious juice and AFC North title implications. Injuries in Baltimore have changed that narrative, as QB Lamar Jackson won’t play in this…",
+        "data": "2026-12-19T14:30:02.000Z",
+        "secao": "steelers",
+        "fonte": "Steelers Depot",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 12.129015663580248
+      },
+      {
+        "titulo": "Steelers’ DK Metcalf gives his side of sideline argument with Mason Rudolph vs. Jaguars",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEt1azFFWmE1RDYwa0tUUktlMllHWGpPVjYzRlp5MVdPbkdWeGpaa2lkb0ZSSUxaem5uNjJ2dDc2dmc1dEU1NmV6Z0VOLUt4M0V6UWNmVXFiakFJTUdaMHQ2WkVNbi05TFF4ZHBRZV80YnlpRDYxTzZDejhhR1RsTFhaZ180TVZHMXg0?oc=5",
+        "veiculo": "Yahoo Sports",
         "resumo": "",
-        "data": "2026-12-18T16:13:47.000Z",
+        "data": "2026-12-18T18:36:57.000Z",
         "secao": "steelers",
         "fonte": "ESPN (Brooke Pryor)",
         "lang": "en",
@@ -885,44 +919,231 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.777820987654321
-      },
+        "score": 12.105481712962963
+      }
+    ],
+    "esporte": [
       {
-        "titulo": "- The Steelers Pro Shop",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zeGl3djJvaHR0LV9nS0hTR3hLT3R4Y3BHSFZmQWpzWHFCNktyclIzU25OV21KSG0yTGxMSXd3VGVvb0szX0ZOTTJVRU10dlBFeGhfZVlLelVjWjd4U3RZ?oc=5",
-        "veiculo": "The Steelers Pro Shop",
+        "titulo": "Da Série B à Sul-Americana: Josué consolida protagonismo no Coritiba e traça meta para 2027",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeklFOEJoQ212M0V5U0F3cXJkM3N4V01XMzZNaGNjUFFsTFo1cHA5bTNWMlAyR3F2LVhVSjV5M1NsY3haRUlHUGFMRm5wdFJpVng5UFppdGV5bExzWmpsTlVHOEk3SEptc2dnMDJPRjNPQW1hTXFLRWZGM2tJUVJRVnY1M3AtaDVsTDJ4MmhXWG1FV3h4NFdnRTU1WDh6TEhKWVpNSlpCY2d2cUljY1F2R25hcXg5YnpXNk9vS0dqNHJBMk1jN1JqTzhVY2JvbGRNNjNXU0JBR0xVelEtMFZ0ek5BUEpTbkp3OHlJRF9JT2pzalRh0gGDAkFVX3lxTE1oSU0xUVpGQU9pS1B3SXo4cUJjT1h6TDlyeXJnMVFLSy1ueUlIOHBBcEJwbHB3MDNaakE3OGRTbWFiMEttOGgxWG1KeEFrX08tUk5BT3ptSXcyWGlDanhUX0pjbkRzYjBXR1NJZTBRZFNWb3ppRGFUUko5YzA3dEZ2V01TZi1ZWjBBSUNOMUQxTThFdVhkaVM0ZXdWbHpEOURhSW1hNkZkdWVjbG16dWZoajJBTmxtOVYwbk1yMXdQYmU3N1RmOVJxWWxNcjJ2c2h1clVtNnZqZEZsZW1CLVJ6WldhN1hhV3pBdHYyRmRRd1ZQQm9fNjFtNHhfOWtMcGdvNFU?oc=5",
+        "veiculo": "ge",
         "resumo": "",
-        "data": "2026-12-18T22:30:05.000Z",
-        "secao": "steelers",
-        "fonte": "Steelers.com",
-        "lang": "en",
-        "peso": 3,
+        "data": "2026-12-19T15:30:10.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
+        "peso": 2,
         "setorista": false,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.51995061728395
+        "score": 13.907410725308642
       },
       {
-        "titulo": "Steelers name Monroeville woman 2026 Inspire Change Changemaker",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVEzaVN2ejRoSEdGTXd0d0lXYUtjVktzYzdmNWpReWFtY2VOeXNpcW8zQi1wSEN0UmRkNnpYTUdqaTl3NUJtb1R1N3J6bG15cjU5cFVR?oc=5",
-        "veiculo": "TribLIVE.com",
+        "titulo": "Marcão poderá voltar ao posto de auxiliar em caso de insucesso como técnico do Fluminense; veja detalhes",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0Zhb01jbmVjNFp1VWM5VDFWdEVSS01qZl9OZzNsc1pvT2drcC1MVXB4MjdiUkpwdzN2TGtlOWNSMmU1ZkV5MVV4WkRGd1ZEeVYySW1DLVFwb252MGhBYVhvQldoa1d4T0pVR2l4Z0lRX0ZoTGRkUFNjR3V4d3Z5cGtGNnVRX3U2QXNGbGRvc25JeV80VFFWd0hGWElyS2oxbEdCNG9FemJZVlpnb1lIVVR3aEJQMTJ2RERsb3VYUXkzTFd6RWVJc2dJZGk5UnJ4bDN3a05vUWNpLWVRNHpSUHZhWGxuZ3JKeU9RVTJKUTZNemVrclVpbWFEdGl0SUZFazVJMdIBkwJBVV95cUxNRHhDenNGYUFnQm53NnptV0U4ODN0LTJyRWxWYmNKbmdUWjNOWHFncERXRmxFQ3hCQzdXMUptYi16eTF3YzV5bkl3VXdsQ2k1cUc1RFY1SEdyOU8tcEdnYUNCUUVtcUt3MGJ0TmZYX2tJQllwS2tPU2ZfWFJVdDU3bWJjSnFCcmNqanBWeS0zdzU0UFY5WWpyV1NEeXVEQUZKUURGM0Rfc294VmFRbEN5cXFoZHdTNnp4TGI2MS1rOEF4OGotVWlVZU5jMFlOcjVGUUVVdzZTcjQtMFRVelJIaTVyQzJiN1hhTUd6VmNQblhxYmRKdFI3Z2pNVldjc0ZQdldvenNMYjFRbG1xUmI4aTcxRQ?oc=5",
+        "veiculo": "ge",
         "resumo": "",
-        "data": "2026-12-18T22:25:09.000Z",
-        "secao": "steelers",
-        "fonte": "TribLive",
-        "lang": "en",
+        "data": "2026-12-19T15:00:01.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
         "peso": 2,
-        "setorista": true,
+        "setorista": false,
         "destaque": false,
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.497111111111112
-      }
-    ],
-    "esporte": [
+        "score": 13.76782739197531
+      },
+      {
+        "titulo": "Finalistas do Campeonato Acreano de Futsal Sub-20 serão definidos neste sábado",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1VObUZjYnZkdVVlSzk4LWVZbDRzakljcmY4a2tTMFREd1gzczc1ZGxHSFRYSGhGenNWR1BfeGhyRlFsRGxjLUlDTmxjblNRNDhHekU1dTVnMzVTcF9DQi03akVxRFd6TVNSdmMybVpLbnp2dE1Nb0FuclgyQWd4Q1M3N0d3dGZCQTdTLW5IWktBWnlxcXpZdk00TXFKUlhiNjdSMlR3NF9fTGdmcmE0TFdXb0FkWnNELUJBMWljYUxQZEV5akHSAdQBQVVfeXFMTTRHRHJlNXVLWGF4cjZVVXg2ZXZROTg1bGZSNDhjWlJIOGRIWHBfbGVBNWd0TUlEMW1Ua05ET09oV2JmaTVleE9kbkg1SU1tWTV3a2dWTEdScmhvZTc1aUFqbE54ZXFLNUlGZkloX0ZyblRwV3JrNlpIaEJSQVVIY2tWVU01WmFLZk1zYkhIY0llZ3V0VmUyV3hDQnY0MWlTR0tVVzF1TWtKS0dwbWdzQnZva0xHU1NzMTBrd2hfVElsRnJFMExUank5UU1XcEVoVUpneE0?oc=5",
+        "veiculo": "ge",
+        "resumo": "",
+        "data": "2026-12-19T14:52:00.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.730713194444444
+      },
+      {
+        "titulo": "Ferroviária anuncia lateral com sete títulos no futebol europeu",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWEY0dEdOaDJjOEQzTUR5OUszdnljU2lKWGdYSGxTaV9Hc09kbFpKV3dCMHhVcEZQSnVrSEJoMnJjMUJIcWd4VkhxTUxFZlhQTW5TYUlBTVJKQnA3NllyY0tITkNXaGtDTmp6X2phWFUwOUNoUzhHUlY5b0o0RHhFSC01ME44X0xHSjNNSXAzYzBhVHRkTDZ0VThHZjdyT3dYTElSblJkQXRRcGktdFduWXV5VFBjaXNqemtEWTBuMkxkY3EzekpvTnprOV9XZzRSV252OUd4Y2cxdVBCbGI4d0w4TEk0dnp0am1rUFVncDU4a3J30gGDAkFVX3lxTE8tN3hzV0s2M1hGNlZkQjUzQ2J1bkdrQWtfLVNRZWtDMjJRVGxZbktsNDROTFl1VndjSF9lVzI4ZTVKOVZvZVFSamRFaHdQZ2YxR0lQREYyaDd3T3FkcV9CNVJiT3dWd09Gd2pqZnNyX1B2UVVHWkdFUjg2b2RHZlZUWFFLLUtpNWt0S2haUWRkNkdqakxra3piVWlabkNrNnBDbVI2bEFNLVF5bmF6SlplOTl6UHNtUm9tRGRCTTdXN0ZuWk5feU1peThhVFBDaUNTVVNoMUdEcUpZNHQ0RmZ0RzFERmR6dFJqaGs4N21mT1pzbzRWU1d4YTJteEUxZS1mUHc?oc=5",
+        "veiculo": "ge",
+        "resumo": "",
+        "data": "2026-12-19T14:47:28.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.709725540123458
+      },
+      {
+        "titulo": "Atlético-PI recebe novas premiações individuais em evento do futsal brasileiro no Ceará",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUtObEhxcThYaU5wZDVYNko2UTFMQWNaY3lVTHcwSWNSVVRtVFNjT1lyTFdzZ0FjVVZDd1ByeHd3LU1MS1J5bmxNT3VJWXBkM2R4QmZpSGduV1BjRFBlWUo5eWZfd1JHZGVRcDdEUXNTM1FzNnU1YUNNVkctTjBNdTU3RDZrQ1lRNVo5RjRfdUZPNTZ2dUw1TzVzaE9FQjBYaGRaaGdvMFZxbVZfRVRoRVZueHM4UTYwY0ZtWS1aaDZhX2g3TjlnWjVwQ0ZBcjNFejFiUDZKNHhWVk3SAeoBQVVfeXFMUFZTaENLQnBmWHVWb092aGcwd254bThlNkxJS3IzMmtiZUlTejllc2owUEdHTmxqQzE4U0ZOMWdmanVtZzYwdThvc01WaGd4NC1vZ1FmY1cyM09ZYXo0SmF0Rl93ZGdGbU04M09JU1hxTVBRTlY0bDctYnVjbXp0bWoxZGxaYUdzRURJcTRvYlctMUFpZkdLTURodmxPTExleWFadkVtLXYtenplOElGd1E5MFZseXpqQTFQazhHRzBBNDhwX1RQYXhjYVVJNVpva1NmVHJwcy1kanZlX19McXlpMF93QjBWVlp3?oc=5",
+        "veiculo": "ge",
+        "resumo": "",
+        "data": "2026-12-19T14:20:02.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.58271936728395
+      },
+      {
+        "titulo": "Grêmio estuda investida por meia que tenta rescisão com o Ceará; saiba",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWxiekFXUktSNDY4TzE3MWRFbDU4MXFObzZlXzJtYmFReXdBRlExdEw0bFlpVklXTkpJbHExSmhqX0pBZXpsMTVWUUFsTVNHOWk2S05SNXBraXBnVUh2TzVNY1NCandDdWtsMmN3cjV3VGFja3ptcDNKMmFDWUhmOWVDdHBVdURGdUhqeXh1YnBZeHpBa3lsamhITnhTcFRQeW1qbTJUQUJ4eFA0OWg1VzRFWnVlQzROdWZsMGVlejhiWnM50gHTAUFVX3lxTE5oTFE4X2hLQmd3UDQteWQ0b1dnckVPaklRcXRYWWFDRWlDamZpRmxINldKclZDVGRxNTN3MVBsOG4wYkdaVFdjNklpYUZZQWJza2EyZEoyZ29ZeFVtYnA0ZGJyM1lzUzNqcFQ4WFk2X25QSUFtM2g4aFpJcExCZFJ3a1JhQzNINHNha0dINU5PZlJDN3pRRHF4NGxjR0tRZFVFNjNmak9TNi1WZXBSQ1JmdHBiT3paNF9yWmFCazZBb0VWY0x6R0xjWkNnTWdXOHpSVGM?oc=5",
+        "veiculo": "ge",
+        "resumo": "",
+        "data": "2026-12-19T14:05:01.000Z",
+        "secao": "esporte",
+        "fonte": "ge (Brasileirão)",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.513197762345678
+      },
+      {
+        "titulo": "Source - TCU finalizing hire of ex-Alabama OC Ryan Grubb",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmZmbHBaRTg4M19Eak1JOGotSHZYQ09BQnM0UXJDLTAxei04WGdvZnFxendRRkhjdGl2OWlWX3FqYkk2SFd2QVJDX0xweEl2TFVPSElFS3Fhb3pKalRWVWlSQjd6NFVQNTllNzVwLURod3ZsODJaWE5faDI5SHY4X05mQjB1R3pFc3ktaHdnWEZJTUZaNUxPcDZOd2ozdC1yMTFINGFrcHM1aG5YVHc?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T13:51:00.000Z",
+        "secao": "esporte",
+        "fonte": "NBA",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.448305787037036
+      },
+      {
+        "titulo": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHpQNjd5R3ZrVTZGa25scjVYZV9xTG1aajdLT201RngxYmdJMlhCMmVlTjBMcVNUR0VEcjl6cy1oYTFqTEpuMjdVdnVSRnZRbXVzanlqMGxmRVdxMVk5WlQ1TGdNMG1NX2hvREJLZ2Vxc3VhbHUzVDJBc1RCdkdmOWQ1Y3h2dUk4cGNTdmZsR3pkc1lfNGdGOW5GSFN2RFNpRlQxUjRuRDZXMlFh?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T13:40:09.000Z",
+        "secao": "esporte",
+        "fonte": "NBA",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.398074305555555
+      },
+      {
+        "titulo": "Man City vs. Hull City LIVE: Premier League score, updates and commentary",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGpjMWJ0d0wxUTJsbjhIMk5xd0JObVhqRzJPZ0diLThnX3NRR0Q5TXhWdmZXRVVaR3gyRmw4Y1lxbDlqZU9JdUJNVjg2QXgxREYzNWpkQ21UZ3JIUHlDQmlQd1ZZZHJqQk44UlFneFNVLXExRzJMZThpQ3JuR0NVZEppV0lQVk81NzRzWUlsWW1xR3dxeEU3Z1Zsa1pIa19EUnpWUklYWl8wQQ?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T13:38:26.000Z",
+        "secao": "esporte",
+        "fonte": "NBA",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.390126774691357
+      },
+      {
+        "titulo": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXQyVnlwbDNLc0VXcmc3OFpYMGtSM095YUhWZ0xNX1BHYW52U0dCNG12N2hsV1liSTlQSTk5aXVsNFNmWVJNUzFSNVdYX2R0RU1UVjhOY0tOVW5GakFTd3UxZ1JaNE9pMlZPYjhURlpQcUw0cHZMdEM2blNhdEl6VC1feFVxNHRVMFlVcXZ2TmtXR1I4SkMwMWVYQnVsU2w4ZGNqNTdoVQ?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T13:37:00.000Z",
+        "secao": "esporte",
+        "fonte": "NFL",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.383490972222223
+      },
+      {
+        "titulo": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzRCR2dpZ2R4TUtuaFp1dlRrQ1pkWUZRTU9QZHE2VENvbWgyVXdtdnNNYk82NVlYRWs4SjFSTUpCSlY2ZjZPOG8tdTV6TDB4NnhBT1JzNUwzZnpwSEU0LW1CZkFlUXdyaklkcW5oTUpFT1Jvd0pOOFNHUEk1QVhkdkFNTkhkUTFVWjNFbENhMXpyMW1yaHROdg?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T13:19:00.000Z",
+        "secao": "esporte",
+        "fonte": "NBA",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.300157638888889
+      },
+      {
+        "titulo": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaS04WGF2RFhlOVN4cnpVVnNXNnJYNm5nY2ZsREl2bVV6dDFqSXlhMEJ4ajg4OGxsbUJjUVN5V2VIZzIzbHFqRHg3VjRReUZUMDJLQk5UUEx1TDhyZHdBVFB6T1FBTlNPSzJXUl9oYU9nVTR1RWhhN2FJVDVPMDI4a25iSHZBaGZzQUR2Wm96QUJnTF9yVEVj?oc=5",
+        "veiculo": "ESPN",
+        "resumo": "",
+        "data": "2026-12-19T12:45:00.000Z",
+        "secao": "esporte",
+        "fonte": "NBA",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 11.14275023148148
+      },
+      {
+        "titulo": "ESPN Global - ESPN Global",
+        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE96N2RubGtnNkhXVHhKb0NwazItRzR2bVVtZzM3akFUdVJZU085R1UxNk8wSXJQdi1zVXhRdw?oc=5",
+        "veiculo": "ESPN Global",
+        "resumo": "",
+        "data": "2026-12-19T11:19:19.000Z",
+        "secao": "esporte",
+        "fonte": "NFL",
+        "lang": "en",
+        "peso": 1,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 10.746068132716049
+      },
       {
         "titulo": "Costa do Sauípe Open é eleito o melhor ATP Challenger 125 do mundo em 2026",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVY25jNkt1dmlvT3Y1WlBSNXBNOVVLckxoRjdhakpwb2dMLVkyU3hXd3RESnBnblZjQl9jdVZaeXREMzk5emtEWktyckxuWmFvT2ZMMnJIT2s1UGdNc3Z3Q3FZbEdJQnF2NlpUbzNEU0NKYVRFX2cwUU5kcw?oc=5",
@@ -938,14 +1159,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 11.894796296296297
+        "score": 10.55964837962963
       },
       {
-        "titulo": "'GMFB' provides initial thoughts on upcoming Bears-Bills matchup this Saturday",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaW5DaF9aLTFQSXlTMjIyTVFHNmtOdExXcW1rV3ltRjFzZTB2RUt6QUg5V0lsLWF2RTNOYWsyNHNJUGVGQTltYTBsWjhhdFBxZGFnSHhvV09tTkFZbGpQZlpGY3g4cTBRdGdORktSRnh2d0Nsa2tTTVVyclA3a0J5UF81dGNSZElRdXF2SFNSWHgwbFpvV0NnejJqckcycUVZci1UZEd3?oc=5",
+        "titulo": "Clark Phillips III 1922 Situational Stats",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eUhEX19nMHBTTVVDYUlldmRoazB5WERxVXh2ODVGQ2hwZGtrSzdkSUNlbExHUVFjd01lTENWbkZLcWJyV1JQMmR1TjFKdFpLdFo5OEVmdDhNQU9RbTc3WkxWdzhhS2Y5YWpZMWRzbFhpNXlITnVoSnYtaFgzdHc?oc=5",
         "veiculo": "NFL.com",
         "resumo": "",
-        "data": "2026-12-19T09:34:12.000Z",
+        "data": "2026-12-19T09:05:54.000Z",
         "secao": "esporte",
         "fonte": "NFL",
         "lang": "en",
@@ -955,14 +1176,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 11.594564814814815
+        "score": 10.12839837962963
       },
       {
         "titulo": "Ian Rapoport on latest news ahead of Week 15 | 'GMFB'",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYnZPVlU4WWFDOTFEaHJpeExaM3h6VmFNd1dvTEFsQzJSZlRGb18yN1BPVUs0Sk1iVUxFM2ZhSWVuVThQMXltUW5EUTlMMlVUUHV1TlIzakdEVUZWWmhGNkhwellVQk1rQXNQOTRLZlZjdDBZbDhKVEdMdzZSVDYzNGx3?oc=5",
         "veiculo": "NFL.com",
         "resumo": "",
-        "data": "2026-12-19T09:00:00.000Z",
+        "data": "2026-12-19T09:03:54.000Z",
         "secao": "esporte",
         "fonte": "NFL",
         "lang": "en",
@@ -972,356 +1193,16 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 11.436231481481482
-      },
-      {
-        "titulo": "Classificação Next Gen Finals - Reggio Calabria 2026",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd09qTTVqc0NYVHFzZmVyVkxVZHE0Y2tNQ3BJUElOcHhlQ1k0bk03RVYzZFRVam8xSlh2aEw4R0xXcUNaTk9NakREOEppZ2xGelVsRHVHd2NjS3A2ekVsSGY0cjhHNVFDRUNxeDhoMnp3ZERHTm5Tcm5LM21YVmh2VXdOalZmRGZMVnlKRWk1SHlfYWx5YVpERUlqaHJfQQ?oc=5",
-        "veiculo": "Footboom",
-        "resumo": "",
-        "data": "2026-12-19T08:53:41.000Z",
-        "secao": "esporte",
-        "fonte": "Tênis",
-        "lang": "pt",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.406987654320988
-      },
-      {
-        "titulo": "ESPN Global - ESPN Global",
-        "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE96N2RubGtnNkhXVHhKb0NwazItRzR2bVVtZzM3akFUdVJZU085R1UxNk8wSXJQdi1zVXhRdw?oc=5",
-        "veiculo": "ESPN Global",
-        "resumo": "",
-        "data": "2026-12-19T08:18:15.000Z",
-        "secao": "esporte",
-        "fonte": "NFL",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 11.242944444444444
-      },
-      {
-        "titulo": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd01sS3NRTW9sZXE2c3VFaFNCVnF5Z1RabmZRR0dvd0ZuQktrc3dTcVNrbjBNSU9mbFBPMFc1QnlOeU1MV2dGWEFXXzh0emhkWmFCRTJYUl9SR0EwYzl0SF9BVHF0Vjl1MG9jOHZET0IwZXRRelRPQzBpQkhDZ2dhSTVKcVg5ckEyTEhpZlpIYWxiekU?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T06:55:00.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.85752777777778
-      },
-      {
-        "titulo": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUo5S0RJUHNfdGo4eXBuc2stNzlzN3dob0M1SjVvNWJPMXE5UWhjRGRtR0x1d2VnLWZmWDhnMU5mcWd4MnV1RkxSTEt0X1lQWVhSMEJYaDd6Ml9RWXQ1dmdUX3NYWENXZHpnVllwM2tFVjg0MWhWMzR5dmhwWmJqek9UY0FXbU5ic21wenNRYmcyTm5rdmRUbEJfajlBMXBTWl9GRng0WUp1ZGt2aWZlMldpZ2k1WDA?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T06:33:39.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.758685185185186
-      },
-      {
-        "titulo": "Thakkar M. vs Eriksson A. pontuações & horário",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XejZIT3FJYXQxbHZRLTlfWk9WOUFRME1zWVRLSjc2Vkw0bXdFMmxyTjRrSmxUejB0VEt3bklMRGpPQ1ZWRl8xTW03TndPVTQ1U25ELWNRWHZsUFZaU21zNlJydTAtTnhnS2pJaExBWTYtWk9NQkZ1RnowcVVnUDQ?oc=5",
-        "veiculo": "Sofascore",
-        "resumo": "",
-        "data": "2026-12-19T06:08:03.000Z",
-        "secao": "esporte",
-        "fonte": "Tênis",
-        "lang": "pt",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.640166666666666
-      },
-      {
-        "titulo": "'Amazing' Matt Turner can't save New England from latest MLS Cup heartbreak",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjZkSUdrNWRMZFVzVHRBRDRVLUlGTGV6dTkxRzRLZ2VOa1JsaUxSQ3BsSU1ndmpfUHo5ejhPTG4zZkp3MHpHQzRVSF92U2FYalhyZ3ZQQXM5WnJSdW1vUWpwS2UxNVd1QnZkU3hON3hTZHp2Wl9rbmduZXdiaTdtVXdEM015S1hMWF90UVVFRUlfR3NnMTdFLWdiWnlYcl91dHM4Y3F5UXRidU9qRnFaTzNn?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T06:01:00.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.607527777777777
-      },
-      {
-        "titulo": "BYU trolls Curt Cignetti after beating Indiana in College Football Playoff",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHY3cTB0RzJLYmJ5NWdqX1dGTHZwWE0wTHJXeUx1b0NvOU1hc3lpN1F5dlVNYzFlYlctd1p2TG9GR0plYnh3Z0p1NVhkRklxb2NYX29SQ2RRUVRCNWEyc1VfSUMyNzhXWmtMWXRsa0dWT0c0TGlzVEgtaXN2VGUwNzBJcENKMnFQY0c5cHB0amdiMlE?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T04:59:00.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.320490740740741
-      },
-      {
-        "titulo": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0FyUmZQRVpxY0hULVlZZ2xTQXI1R3lnMGc3UnZqLWZleml2Rkk0ZnBnc1FpWkE0YzNqQi0tN3ctZ1VTbXQ1R1VQNmZ0R2tIbkdkQW9PeU91Vkstd3BxTU9vWVpkbTFIX0gtNlBDYVNFVG02RGtkU2ZLWjhodjhOVmxOY0xSMzBORlVJaHE1UXF3SnJI?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T04:55:00.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.301972222222222
-      },
-      {
-        "titulo": "Sights and sounds from the first round of the College Football Playoff",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2trRjNyMjlZVHNjMGJQMkI1UkFxUFNWNllrYjFfbFY1c1BzTjgzenZ0Q3Jlb0g5elh6R1BuX0xiNzMyaFprdTBQMU41bG9aTGM0LVFiaUJoQjFHYW1Wc3FfRUFkLVR5WjVsakp5Wm5CQnFKVmdxUFk0UTFCV0hsN3R6eFkteVZhWUJ5c1ptN0hpTGZRVU83OUtudFloNlZzMUd0NWNkc0JXOTBK?oc=5",
-        "veiculo": "ESPN",
-        "resumo": "",
-        "data": "2026-12-19T04:43:55.000Z",
-        "secao": "esporte",
-        "fonte": "NBA",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 10.25066049382716
-      },
-      {
-        "titulo": "Itajaí receberá circuito internacional de tênis em janeiro",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1dnSVZfaUltSmY5bk1jV0xuMGlxX210alE2TUt6bkdUNzl4V0NaRl81bUdNMm5sbVZNNnNCMDA1SEJ6TkVlSEROTVRnMmJIY3Z0Vm5pUS1vVXkxMVRYbDg0QmYtSmVmSDdnYjg2c2taQmFMdXFBNlVRM1VTd3ZkZGluN1U2T1huN1dmbzZNZkJkQkRKMHlRNnNnQQ?oc=5",
-        "veiculo": "Jornal de Pomerode",
-        "resumo": "",
-        "data": "2026-12-18T23:58:39.000Z",
-        "secao": "esporte",
-        "fonte": "Tênis",
-        "lang": "pt",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 8.929981481481482
-      },
-      {
-        "titulo": "Pai de Alexander Zverev é eleito técnico do ano pela ATP",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNTg3X2FzMExuSDhBbnoyMnJnVDhmVm1qNkxFdnMtTXlQLXZLUWNJNjBHb2ZwaEhaZ2VhUElFWloyeEdPVllva3VmTFhidEZ5aTQ0QXRLZ19lUGlYUXQtTEVUbDZUM0UzT3ZjSU95WGRmeDY0MERsUjRZMWQ3eHBjdVFVbUdVUHJzcWxuSHU5TW5MMmhpcXUwS3JDaFBIQQ?oc=5",
-        "veiculo": "Jornal Diário do Povo",
-        "resumo": "",
-        "data": "2026-12-18T23:50:00.000Z",
-        "secao": "esporte",
-        "fonte": "Tênis",
-        "lang": "pt",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 8.889935185185186
-      },
-      {
-        "titulo": "Keion White boosts his 2026 sack total to 4.5 via Sam Darnold takedown",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZFhLV0dwbnE4ajBJSHlkb0xIOXlacG1pVFZMMlpZdHRZWUdtOGRid0t0VGZKS3ZSWGF4UHQwT0tYeGZCY1VhUlJYVDVZQ2lRNkxERGpHS04yZm0tSWd2U2VVZDMxMEs0UjE2MTYtNzdudVpfT0JHQ0ttaFRFQVN2cEJVY2ZZcG9oWlFFOFhpOENWS24xRV9WNFFBdzNiMHpxVEhValRpSzM?oc=5",
-        "veiculo": "NFL.com",
-        "resumo": "",
-        "data": "2026-12-18T23:46:24.000Z",
-        "secao": "esporte",
-        "fonte": "NFL",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 8.873268518518518
-      },
-      {
-        "titulo": "First-time Pro Bowlers? Jordan Love, David Bailey, Travis Hunter among 10 players who deserve honor",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSmwzUTFUZlBqcURqTlVCNC15TE1PZVdieUh6SGxlY1BhX2tIaW9hMzJWaUloYUxhc0ZvaXE5RkhXX3RudGE3YUlzS3BVMXJvanZFNkRpUzVUZnF4b3BQWnVpbEdaWC1lWVhXQy1FVWREVHhRUXFobVFjMG1KTmZMMVhSekhxSXhkWEFkVlhlZTBITlhNb3NaYm5XaEc5ZWFnNmxJWWU0RXoxU2FsRGNOdzNuek5wbGRLSks2ZjdB?oc=5",
-        "veiculo": "NFL.com",
-        "resumo": "",
-        "data": "2026-12-18T23:05:17.000Z",
-        "secao": "esporte",
-        "fonte": "NFL",
-        "lang": "en",
-        "peso": 1,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 8.682913580246915
+        "score": 10.11913912037037
       }
     ],
     "politica": [
       {
-        "titulo": "Máquinas chinesas ampliam participação no Brasil e preocupam indústria",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHVLakNOUHpFSGpFRE1nR1YzMnhDWWJldTJJZEVNdnRlSl92X2hDLUNrNklXeDRpLXZ0X2g0VTg2RTVUSXpMaGtvc3hhcG1leDFzLUVoN2ExT1dXc0NmWkl2aHlHbEYzd2VBQ3plRm1Remp5c09TZWpXeHlUUkVheXhqcWpsRW1KMmpPSHRvd19aYmtiMXFkcFFBLVZXRHJKNk9BY3hOQ1g?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T10:56:25.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 15.975197530864197
-      },
-      {
-        "titulo": "Trump pode pagar caro por ofensiva contra o regime de Cuba, diz especialista",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHhOcjJJZGFIYXdJYlVuM3FSODVybXoyZWMzUWRuOGR3SmotUkJlbmtYUEtpRWhscWRSZU92elJQV3B1LWhXakxYazRZYTlQNmduMlU2dGVKbHJyVkZPaHN6UkxBYmxEbWdvNkJlOVJvd2lKdVFHUmdoMGhBMjdMS2x6dTJMQzgtTG9ucV9aTG9BWUNlMnBHeWxFUDFUOWVxelFuWldGSThtTE40U3pQZk54cXF1VkRycW9B?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T07:40:33.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 15.068407407407408
-      },
-      {
-        "titulo": "Eleições 2026 - Resultado em Itapé",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUx2Rnc5Vkx5QU5yX2VfV1hUdDNrSW5hUFR6aE9QZWtUWGVMVHdiY05lS2pfNG5naWthSFVVam9UM0ZZTTkzbXl6REVxcE1yV21SR3BQNDQ4R2N3NkhDRjRmZFBIUExSb2p3bEgxYjNpd2VUb2t2T1pfanRidUdiNDZfUjZKSDl4Wko1Wk9BeXBNanRDZzVSd3BpemE2d9IBrAFBVV95cUxQZHlXbHdOVFlHdnJQOEJvRVZhRkZGYmd2NGZQQU51X082ZEg3UmlkaDlXTVVKeVB6YVhTMW43NWExeWxuY21mbllPM29UTTJBNzRBYVVCT09wSTRqbm80RXdCeVB2alo2cmhONjloWDB4eDBOT2tqT29ib2J6LWpZWlBINlR0Z0pqeWhEUlpjdVE0ZkoxcVFYbzJoZkh2N243VkRQaFZ4OG1NTHNz?oc=5",
-        "veiculo": "G1",
-        "resumo": "",
-        "data": "2026-12-19T07:22:51.000Z",
-        "secao": "politica",
-        "fonte": "g1 Política",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 14.986462962962964
-      },
-      {
-        "titulo": "Eleições no Congresso: Hugo tenta travar articulações do PL e Alcolumbre usará recesso para buscar apoio da direita",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTlRLMjIwUDVJcVExcDMtT3V4b0hnRmNQbHpkTXhlYjRfOURBQ0h6clBldFY5OGlqOHIzcGw3Nno0MGNZZ0kzckNJTkJxWjJZNjlSZEo4empMakVGeVZMREdtWjkxZGtsUzNJcWYya0J6aW1uMlFwREhKVUdBYzZ1UHEzVE45V2hKUFYxdXhVa1dXOE15U2E4NDRsYzkwM1BhbHVJOGFpRHg2UlN0Y1U2YmxubGdvVUNnQVNmZGJ4ZUlneFNRRV9HYXV1d0taeU5uMGVQR2JweVFVemRzbmZiMzJZcmozS08z?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T07:15:30.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 14.952435185185186
-      },
-      {
-        "titulo": "Fachin superará as guerras de liminares no STF, mas com dificuldades, diz especialista",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ2JxdlF5U1A0cEtUc0xrSHdzeWwxVVBGOWhYWDRVZHFJbDR4Y3liOTdPZ1JlVFpvMXFiTXFwVGc4YTFQb0FnU3JWeFFBdXBKOE1BR1hCdzFJVzVhUjlEVUhuZzYwMHpVLUg5UGZqU0pldklISjdkZWNZaHRKVmQ5cFV6TkRLMkEwUmJfY2s2TVFndXhFT0hqeUtXN0VvMWNUcXgxYlJfb29YaFRHSGNOSElWUHlia2Y3WGlyaUdEb2E?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T07:01:28.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 14.887466049382716
-      },
-      {
-        "titulo": "Fachin vê proposta de Gilmar como alternativa para conter \"guerra de liminares\" no STF",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY01HLUVQYWRPT1lyWU9keXA1SFVlc2NKa2FSeGo4YW40cDFINzFEN240N05GUWtvWE1FWWJ6bERNZGdkQXktS0puTjN4VFpoRlBrWmYwcW5wUUdEQVZZenRackRuZ2JYZWxyQXdEcTlMNEo4MzZxUXVpTF9vOTRCM1J4NkJndjZrcHU3OXlmSXhXSEQzb2VSSTlRS2hPa3o2MnJvNEVhSVR3bGRTXzlqTXRSTWFZOGttMHI3ZTg0OEI?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T07:00:53.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 14.884765432098765
-      },
-      {
-        "titulo": "Supremo precisa de mudança profunda e troca de ministros, diz jurista",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamFoWm9JRUNTU0RxZVYwMEhkMWhjRzJ6cC1SM1NVSzFoZ3VZY0lZc3FvdEM0VHloMXI1aW16N3Q0ZVN2ejk3ZXd4VjdCX2taOExRNXVjVUN1R2xrR21KQWhmUERicURNcDVmZko2ZzZFdE43UnBsYktZWkIwZ2lFcVZNczNuYmo3N1JXTHQ3dzFtanBsb1lGYlJwQlJXV0FFVmRhMGxzR2o0cGM?oc=5",
-        "veiculo": "CNN Brasil",
-        "resumo": "",
-        "data": "2026-12-19T07:00:15.000Z",
-        "secao": "politica",
-        "fonte": "CNN Brasil (Política)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 14.881833333333333
-      },
-      {
-        "titulo": "Fachin quer código de ética no STF em 90 dias, mas tema enfrenta desafios",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEdWQUFPWHVNUU5zMEtSX1NBcHZKemVQV2VNZHhibG1pbUtsS0RaSzVvRDZ2MzMxMS1NWlJfZTBBZEpWM3BwTXZ3WHNFWUFXRWFJTVFwclNpN2FWRFQ4UUxyN2haN3poOTBrUFNHTkJSRnMxbWlRVHpZSHBIcGRFNVczemtpNlhvNkhxTGVHeVczZm9XaS11LUJXNmk2OHpEMGdnaTI0TFdlU0JzWXkyUVFLTDFTdFBfcXg2SjkwWXE2VjR6T3hSV05Ed9IB2gFBVV95cUxQZmV5OS1FdUZ6WFdMcDBHRUQ3elpCc21ucDVwVlQwd3RLTXotdWFXRFJibkV1Nm1rRWdoNmw3LVNDMDhTQUpxU0oyaTBSY1Q3SUJJTGNSZkM1ZUFOWno0U3F1eVRFMnI3NlIyOW9JQTd0LTlRcDBqeGQxY2huMmlWempfeE03OWg4YVlHQjJYS09RRTRpakZsVDB0VGYxWGhLNUNONnlCOGd5NTAweGR1NkFZUTBHdERfZkZ5c2haeWU5QkNFVGxLMEpYV2FvYjdXcjlKampuZXd3dw?oc=5",
+        "titulo": "STF condena Eduardo Tagliaferro, ex-assessor de Moraes no TSE, a 11 anos de prisão",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY2IyRnM0T0RWWHZWLXgyM0JtMXU5a2VoNzRNZ3ZJUWxsdlRUb1VDT0EtMzdkR2lGVmlZSHBlUEF1UmNvck42TGF6ODFOQTh6QjhkMUFsUDk0NEdZenFxNGV4TE92d1RFaWtDQWV6NlM2WW9zWGlkUUlTRXdyeWtZOUhvby1sbXlBcVJmWFhLbHV1QWlkNURPUWROVl90alo5U09fRzlHMTM4MkZMY1l2RThLU2FUWUEwSjZsR1lZWE5xWlUxTVNnMmFwcmYwV3pqNlp4R1VR0gHkAUFVX3lxTE40OWJXNUFHelBGOXdfc0dQUThQS2hoeUF4LWR0ZkplQUQtVFZ4Wlk2RDhZRi1ZOGlpWjNQamphd290aEVyUWllczM3QlpGMFdLM0l0V29JektacTJNVTc3TTdSM3VSSlBOU0J3dUdMMGV2cnV4TEo5ZWRjUnY1OW91NG9FSnhPQmpEaDBXdFJLdldzNS11amI1Nnh6YzM5QWo0U3RSR0VUMDJVMTBSTlhzR3U3WXYtemhWb1dSaEM3emowU1AzZWViZUc2NGdOU1laekNaaDZGX19CakVBaHVudjItZA?oc=5",
         "veiculo": "O GLOBO",
         "resumo": "",
-        "data": "2026-12-19T06:30:00.000Z",
+        "data": "2026-12-19T15:36:12.000Z",
         "secao": "politica",
         "fonte": "O Globo (Política)",
         "lang": "pt",
@@ -1331,14 +1212,31 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.741787037037037
+        "score": 15.935342824074073
       },
       {
-        "titulo": "Nova eleição ou retotalização dos votos? O que acontece no Paraná caso Deltan Dallagnol tenha candidatura invalidada",
-        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVHBMM3dTT1UzbHdxRmROc0lkQ19iUG1uNGpxZHEwN01WSjBVRnJTdG5FdTh0cmtjb3hjcmh6T1NFalhNdW9ZOG1Ec1FHVC1IbHFMbXktbklQMXJMU0lyODVONFlpOGoxOG83SG1GLUZjTG9QbEg0WWg1a3pRYU9TQ2xRMmh6Tm02ajBJWVNfNEhRY1FuRXRGejk4UlNNbERmM2psV0JURFItSmZLNHd4TmNtWmJla1BFcG9OMFlaZFF2NnZHSWVFMVZBX0dIa1BTQ05oOUVaSllQRFRiYTJyZzN1TmYyS2ROd3pVRFdLMFoxNDNTYk5zVDVMWHhzc1FPN0h4WtIBkwJBVV95cUxNOUZfUVhpWkxHLWlSb2lRaVF4LWpLSWZyS3p6WW5CTFJjaUV1YVZxOVY1OGpaRk9hQWxGb2hjaDhPenF5VTZaWXEyMXByMUJfRmhTcy1JcjdSUWVmd1NLUnVWQ05RbXc2dUxOZnh2STdwVTN0TjN3b252bDMybDJ1N05zRDlnSm15Q0hDbGk2Y0w5X2k4bDFJZE5KR2lIS0VHc1dHWVBJVGtmWmY4LVB4X2V6VjU4eHk3SnBadXlkWEl5azdrUDRiaGZSR214SERWZG8yaDdnWndveG9NWWxGZGJXOGtHWmstdjU1QVEyei1UMXZiRXJCeVQwcWt3Q1BXaTdLMEJLTkF5M2FFRGdWZGRQRQ?oc=5",
+        "titulo": "Justiça concede medida protetiva a vereadora ameaçada por colega dentro da Câmara de Santa Rita do Sapucaí, MG",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV1N3QTVKd1Bpd2VGVVZZcXRFODFjOXh5bzlHRDBWYmZxNVAxMzlaNGNuUy12TkZRVWFnVXdSMHgyMi1uWXBRelAzTkptNXhZbkhuSHVFU2t5MV9PbUhoMGFJTUxxMkpYUTBpbFloMnJqcVQ4OUF3SFpOUVlmMS1XVlM0ZXB5cmdWZW8wdFRDVElkbTE5ODUtZkhzWDFzLWhMNzJjRnoxTmwwa0dJVC1BWkNSSU1OVDAxcXlqZkwyeWdhZEFmVFBTOGlnMnJETjE4UlZRbDdhZWZOVGF0MC1YcUpmUWFKRzd0NjBONGZEakxJcTRpbDNSTXJkcDB2aVVt0gGPAkFVX3lxTE5ZSmVIQU1MRjlDQzFwalM2OFkxbHFOMGdLTGRqd2hEdGxRVUhYeElZb2Vud0dGXzZVSjZjMGoyclRIT2VRTHdsNThLVVhCVnNfeFlBV0wtazc2UjgtQm5haGNpdTY2MTAxT0Rhc2tPa1J4VnJYbGJTMm1ONUFsMGRVeWFuTk9VWG9uSEd1ZXVmTjZnLWI2anRlMEZ4dHA0WXdBVEFhZ0dIYWlaVFlNazRMX1N6TGtwSU1OaXN5UlM2bVAwNExHbTRUNEFyVjNNR0dDN2FRZWw3UFhGaWpDVllMc3RqWEtObENNM3NRMS03SDRxc1djZmZfMUhiRW1ZY1Q4Tm1GcXoxd3Q2U0pYYmM?oc=5",
+        "veiculo": "G1",
+        "resumo": "",
+        "data": "2026-12-19T15:26:24.000Z",
+        "secao": "politica",
+        "fonte": "g1 Eleições 2026",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.889972453703704
+      },
+      {
+        "titulo": "Moraes reduz penas de mais 40 condenados por atos golpistas, e total chega a 107",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNU9JVFpUTy03ODlhUUFEZ3RvYWFCRVluMmRRMzIzWDdUV0FoODFhb2IwS1FOUW54amhHYXFXVXR4Y1c2T0FTakFJMHNUdHUxY0RTY0hsaUJwb2o4OHJrUy1wSUx2Y1pHS2hpby1SdDItQ2dQVzhuN3d2eHl0dWEzbDF1YURsSUR3WjlMdTNIWEhWUk5PbU1kOTZKalcxYmE1QkRlR1FJLXY0M1BmN3N3N2xlTVUxX0lNbUVUTzM5QTM0Q25lODNMdVVocllfd2VYb3I5UtIB4wFBVV95cUxPTFFyZG9qa0dHcWZlcklaZE84cTRlTmlVRVB1dVQ3eUVrQUJDTjdPSFQxMEY1UWRYNzZEUW9zelZHY0Q2bHd6MU9fZ181WVZDV051MmRqNkR4WVJnMnMzeVhtcndXNHRMcXdGZmJvZGl1a3BfT3pWeE1YTjE5eTk5VE1qOUdYd0xuQXFKWHhRQnpTWGpaVXBzUXVpN2tQWGJzaUNvR2Fhenl5UnllZXNUQTRhZms5aXZyYmYxX095Umk5eXdRX2RROWFHRGdyRC1iUDc0dzd3alFZcXpVYXBHUkxHaw?oc=5",
         "veiculo": "O GLOBO",
         "resumo": "",
-        "data": "2026-12-19T06:30:00.000Z",
+        "data": "2026-12-19T15:20:27.000Z",
         "secao": "politica",
         "fonte": "O Globo (Política)",
         "lang": "pt",
@@ -1348,14 +1246,82 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.741787037037037
+        "score": 15.862426157407407
       },
       {
-        "titulo": "Eleições 2026 - Resultado em São Paulo de Olivença",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDM0UDc5Z0xVYW1HZVNaWkxKZUcyN2ZvX1IwRW4zRjBtRi1VODJ6NzhieDYweHpOaGR0RzFIeVU0TjA2eHRCVUFUWWpERDZ5d05GRlRFMnI4VXJYVFJXcVpyOTlFS1ZSRXZSRFg0ZFV0Sk05VFJJQm5UMzhGUlBQSm1kRVU0d0FMSjNTYi1VRDFJa3loV2N4NE1zenpCQUJUNDl4X3N6MWZuUE5qcE4zTFRRTdIBwgFBVV95cUxNS2ZPNDJOVUJLc21RYUVjaGtObnFzTjJyNWQ3ZWRZMEYyT1BGRXBaZ2JpYmc2XzA0aTBONnA1d3FTOTNfTjAwcnBJMnY0NkJBeFAtZW9Gb3liM0NsY05tZS1kX1RGSUNhWjBqUWc5R1h6ZUJHd0dFQmVJQm9yeXJVbXdKVEFjY21HZDBJVGNmLUJIR3E5Y0dvZDJSdk9tV2FMbXRWMzRJanZUR1kzZy1hQ3l0ckFzZGRWSkxJZWozUnJXUQ?oc=5",
+        "titulo": "Corinthians tenta acordo com Yuri Alberto para evitar dívida de R$ 162 milhões",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzRrUXNzYnotN1ZsQ1Uwb3c0VHJzTUstWU1qRU05QnkxdkhjOEE1dGZtZmZYa3NtNE53STNSV0xWZUpsTVpDWE9kOVBqbDFZVGtoLTNfdWw0Y0xTeTFfUkVacUdfanljY3pwZmR0VXJ6RV9EN2NjeFJzRUJkV3MxNkZiTVdQal9kSm9SazZnR0h5TG9jWFg3eTlmUFoxdG9MTWYzUDdyWVJycVl6end4VTNCbGNjVHM3X0FTeEJTMjZ6T1JVRVIzdDJlcEpPYmlFeGc?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T14:16:46.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.567595910493827
+      },
+      {
+        "titulo": "O que faz uma carícia despertar prazer ou desconforto? A resposta está no cérebro",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2FQd2hSZ29XSGhOeGdzYXNaZnUxdEpid3dpYTJ0TWJ1STZ4d0JoTl9IT2JHbVI3c1I3SUpGb0VRdjhzdzJLTG1uTmh1Q05kdlM4dUFvN0dTenU5VmNDblM4dVMyNnVXQTUyUFZZdmpjY3ZkRVZ2LTdKWlRKRDNGcnZpdEtHR1JjcENrTEx1ek1LSGpvOVFJSW55djh6UUFhSEJkWFVEYS1WOU43aWRQN0l4N3k2c2s?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T14:11:52.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.544910725308641
+      },
+      {
+        "titulo": "\"Contrato da morte\": Os imigrantes do sul da Ásia enganados para lutar pela Rússia na guerra com a Ucrânia",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFk0Q3otNXFncmNUOUg5eGx0bW5mNzNqRmxZNE94a2tEb2pGNlM1MFNvZF95NHBPS2pvdWhYR0VJS0FUbjlOSkhPM1RIeEJqMXRMV3YtcHJOdHhIWnVqc3BoLThqVzc2RDhBRFF4R0g0UlFRSkFVRTJOcjNGOEQtcGgzQ1hhMFE0dEJ0TkZfYnoyUTlfbG9nb0drakRVaTJiVVNjYkxmeFpydTdzUFFIUS14VDc2dC1BTzNmWjJiZTVEaXFfTDdIMWpILW1md2NzSU9IZ2xNOGhCUGF0TkZDdg?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T14:00:05.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.49035825617284
+      },
+      {
+        "titulo": "Dólar fecha em alta após Lula anunciar Haddad como futuro ministro da Fazenda",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDdOdVNsaFVUaTZZX2R3WS1SUTdwbjZtcE5lRzVWVEhPX1F2bHV4cExJZXl6Yjk1RWN3Rk56RzRvbkNVNVhUalUxQVdXWGRkU3hDR3NHeXdjUlMxOHlDNTZmVEZQZm9fU2E2ZkZ2U1NVUDNuc2dFRi03TFMwYzF6OWliOGtSTHBmMkdjNjZn?oc=5",
         "veiculo": "G1",
         "resumo": "",
-        "data": "2026-12-19T04:27:55.000Z",
+        "data": "2026-12-19T13:42:16.000Z",
+        "secao": "politica",
+        "fonte": "g1 Eleições 2026",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.407873688271605
+      },
+      {
+        "titulo": "Eleições 2026 - Resultado em Diadema",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnB0WG5BLWo3NkRkQ09QTjdHb3NFWGRSWk13MkhDRXFoQ24yMmVGdllEZTFJSTNFUlRkSmhMcDdVXzMxNzN2ZzBwd3A3X2x5bThSc2w3UmxqQzFRdk9oQXhyd0NrWG1jdDBoYUZrR0NmY3ZKR0lSTjFxSXpiWVlibmFYVE5HWVdyZnlEcS02TmNRVmprcmRnYTB3Y3JEcjZm0gGvAUFVX3lxTE5Nd043Z1JsQWNMa1BjNkc1R2szSFdtemNaV1dOUlBPU2NTcFhHSHJzOElHMGhWeGxSZndYUWY5bHQ2RFNDT09yYTJlOGFwc1Q3N25hV3Z3cWVQa1l1MFJ4dkhOcTRxaHB6b3A5di03VmsyckhlQ2xRYmRzc2Y4LWZqMFFaU0pFdFVfNE04ZEdCN0gyWktTdkYtLTFVMU1Mczl0TXJSSmlxNDdVXzZMejA?oc=5",
+        "veiculo": "G1",
+        "resumo": "",
+        "data": "2026-12-19T13:41:08.000Z",
         "secao": "politica",
         "fonte": "g1 Política",
         "lang": "pt",
@@ -1365,48 +1331,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.176586419753086
+        "score": 15.402626774691358
       },
       {
-        "titulo": "\"Ucrânia sente-se agora empoderada\", mas \"continua sem capacidade de proteção\"",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLVJjSjN4RHdnZk84ZUYxWGpIdTBzbVBBcTJFWEdFdXkzalRBY1F0SjhjbngxZDlwSlZpM0wxdHMwMmRVUHNvdEs2bmFQTnYxSHBjR2RMV1JwaWY4ZVRFUU5WR250c2ZmMVhlbTcycEIwRGdBOWFrUW1LVTNiTjNTVDJseHBtemRReHJidTFhWFkxYjkyRDdiYUg2Y2NfejdGTEIwMTVjVF93bmhYRS1yVWUwSGl4VWlyeUE1UVBQNmxELVZ4RE1OZzhVRFM?oc=5",
-        "veiculo": "CNN Portugal",
-        "resumo": "",
-        "data": "2026-12-19T10:38:44.000Z",
-        "secao": "politica",
-        "fonte": "Mundo e guerras",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.89333024691358
-      },
-      {
-        "titulo": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-        "veiculo": "Reuters",
-        "resumo": "",
-        "data": "2026-12-19T10:17:43.000Z",
-        "secao": "politica",
-        "fonte": "Reuters (World)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.796030864197531
-      },
-      {
-        "titulo": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeV9FTWJfOUU4bHhvSEQyWXBFQWNXdU92alNSSGp6WE5TSnM4YVB6aHFYUXhNTk0tNURYVlJiQWhybWV0M1pKc3RTYmRzbkZfSi0tNmwxcW56cFZld2NJRXJ2aGdJMEJQZ2IteDM1eFhoN0Rrb1BhU1FpVlRJOFdqX1FwaERrTTFybHlKWFJEazNPSWZ1NlVtQm9YX2dGY3FmRThidFo3a1luMzY0WGJOaWdSUTQzSlR6aGkwMl90dGRWUWNEQjFkeTd2QzdjRkl1UXpuZlBJUXcwTDIwSm8wVENuMmtKQ2V6MXpZQ9IB-wFBVV95cUxOcElfMjlWTUFpYlJ5UTU4RWZOVEpFT0dHdktwaGJuZzQtN0dtZEtQVXE2eFY3ZTRXd0ZMeWNNSWJ4M0UtN3NKcjZiZ0xlRk1EZmI0M0E2dFI2em5ULWdzVlpWSU5MUDFzdVItVmkzUkVsc1g1M3dhbTVYNGNwb2hzQVlTdTFJek4wTGlpVklQM0hPMXB3X2RRVUNSY0xLV1ZFS09DOUNvQXNrVDJOQXRBZEdmUnptZzI0UHpMVXpiQ0lvNDAxejMxR2lRYWpWLVV1LUozVEdaVGlXVmt0UEhlVl9LWnFOcjdqQ2JBQk85YVd4dDl6dXRROG5QYw?oc=5",
+        "titulo": "Eleições 2026 - Resultado em Cianorte",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0V5eHFiQTdWUWhyNkFaUzlRb0x6ZDNWVnNSS0VxUWhyNmZJT1VzcC1hdVJjYXRpZEdMYUdnbWxQVkJOR0xxc29LQnVpWXdkRW9kUV9CODg0S3FOMmVOYU11YmtQNHRtZHV3MXl5NUJJZ3NWUDRDX1pqRjdGWm9UQVhKcVJYZElKNGxzUWpQMlhBcWlDbjJURTFHWklZckFicFHSAbABQVVfeXFMUEhHZEowdFBacVRJemRzSmxwREdSdmdJMElGR3c2dU9WQVdkbTN2aWN4bDdMaWxBS0M1cGVuRmlnTklld1RpQUcycU02cXhTMFN0WDNSZDluTlQ4WWM1dVBzempTQ1JVNUR0aFctNmVxX3AyU1A2d0RMcU5JZ2ZJd0lra1ktZ1RxQTRVX1VETWN1WnV0ajdFeXN0ejdNRnQxTTBtNkhwRUtkdlpoaWgtSGs?oc=5",
         "veiculo": "G1",
         "resumo": "",
-        "data": "2026-12-19T03:00:00.000Z",
+        "data": "2026-12-19T13:38:03.000Z",
         "secao": "politica",
         "fonte": "g1 Política",
         "lang": "pt",
@@ -1416,16 +1348,16 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.769564814814816
+        "score": 15.388352083333334
       },
       {
-        "titulo": "'Vocês são petistas de primeira classe', diz Lula ao filiar Boulos e grupo político do ministro no PT",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0xYNWJraUdiQmZ2UnB2NG1Gc3Y1ZUhDZDlMVFBmNDlab2pHc3pjRGhEekIxOWZhVnYzOTJualYyZEpJZlA0MUZYbERadGJEZEExSWZUVUhIbUt0SjZKUWpmakx1TFJZeFJMaEcxcUlBbnV5U0xVOUFuSzRfc2lxSVhxZV9pbjZRSm91WThxS3RYeEJaLTlyYThBc0tFWFhkSml3T3g2UXJPektmWjk0blhvanFicUd3Y3djN0NReHJrZmp1eVVNQ3pPc1pTS011aFQ0TXF4QVhPdGRxdVpQZjJTbFEyZHVf0gH3AUFVX3lxTFBsdnktU0IzMENBeWt0cG5hV1JQQWRGcldac29QZ21uLVA1eE1kU2oyN0ZnaUpLTzE2d2FnZGc2bmh2cTNaZzdmM2ZubDc1bjRKbVhKNXhKVXNRUmVxTEF5WHZlSlRBNC1HbFdCc3JqU2NXR2w3TGpnZ2hZYlA1SzFxTWlWY0lHeDJXWWpEbmhzRHcyRDM3U1NkemZrc1NvNHZDTjU3V3IwSmdvOTZhck5NR2tJMkpiM1M0M2xqZ3ExUTFZeUhCNFVCbjltc2cxdmhsMjBfZXpRQmhGSXZlREZHU3hRWnB3MDZZYUhySzRlNUJyY3I5bFk?oc=5",
-        "veiculo": "Valor Econômico",
+        "titulo": "FOTOS: veja como é Ferrari de R$ 65 milhões que circula por Porto Alegre; dono é bilionário",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUNSbjNLV1pySFh3NHhrOFBwZUIyc2l5YlVjU3NCRGw0QnFhQ3VJdi1uRjEzZkhXSXBSVERUMGxtTjNzdGxEbG8wNGMySXFXOTlaNHpDYXg0cGdrM3gwM005QmxfTm5LWGNTdnFjNzZDamRrYnA2czhTaWszYk5GT0RkWm9MUXZhMEtrWkVsRklaY0xHdkhhd1BMbGlYeUg4aVlYWG5R?oc=5",
+        "veiculo": "G1",
         "resumo": "",
-        "data": "2026-12-19T02:57:52.000Z",
+        "data": "2026-12-19T13:29:26.000Z",
         "secao": "politica",
-        "fonte": "Valor Política",
+        "fonte": "g1 Eleições 2026",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
@@ -1433,14 +1365,82 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.759688271604938
+        "score": 15.34846010802469
       },
       {
-        "titulo": "India court tells police to register case over Sonia Gandhi voter registration allegations",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3p1a1BQSW9tSWR3T0drMXpHenEzN0tOQWNENEhZb21NZWtsS09Kb2x4ZE1HT2JBVzVZV0loc3V5NkcxdExoaWVPQzBrTjFVYmhQRDNFaFl4M05FMloxUG5xTnRnSURZT2RwYmZEOWpVSGZ1dEd2Y1dRbmxxR2pwYm41ejFMUjR4QkhIUTYwc1RjeVZuMGtmNlY2QXo4NEdXc1EzeFlFNWxJNTNmdkJHV3BiVWZETElhUkRPcEFLQnM?oc=5",
+        "titulo": "Após pedido público, Mourinho fecha porta para saída de Endrick do Real Madrid",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQnFib1BfN1o2Y0lsckZrdzg5ZUFVYjJ2X1NRRnRGNHRuaHd0TFpXQ244UzhSM1lJSnhxbDIzUlpCRnZIa1dRbmU5Q1lZY0ZXSG5PNzZzMWE4cTYwZFg5bHhYV2loMGZfbGk3QlBwdHBORGVKeVdSUHh5ZzQtWGdnWEhlZVJKZUpnT21MeUl5Z25DNWhCRXV1elNreUJ0TzUyVEFKUXZqMEdmZlo3WWdQRnVKWkpjZTJJTWFYQ3I0NXVMUXVCNVIzRFM0b0F4VUxJWGpidF95WmNVM0QxbU9aY3k5TktyTkY5enZFNDdEbU9MQk9EakE?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T13:19:33.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.302703935185185
+      },
+      {
+        "titulo": "Homem invade casa da ex com machado, se esconde embaixo da cama e é preso por tentativa de feminicídio em SP",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTW5SdHpLOWpPOGR4MmZBVXdiSjRmRTRlcFNFSllxT0pfbnVhZlVzS3A4czhyOVdydEhINVA0cWZvRG8xNWlLZVh0aUJjeEdEQ1VDVmRwQUxYbncyeU1QUUV2WkZMVGdVbVJKOC1GeEtJY0RzZVVJUXE2NzVWTjVUVDQwSTMtalNSZ0JiMkdadlhFMExpX05WTVpUX2NjLUxUU2t4ZGdCd3BmSWplVTFVQXZ6UHdFajFMcnBhV0M4d1dWMTFDcnMxVkJsSlNBdlprVWdKNm00QVNoVE1qRXdPdHhjcU5aMGo4cW1hVnhB?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T13:17:15.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.292055787037036
+      },
+      {
+        "titulo": "PoderData: 66% apoiam corte de gastos para equilibrar contas públicas; 22% são contra",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXFrcmUtZU1HX25XYWpfNEdTMUVHVlgtMWxreF9RdzB4VUhOcDgwZFZPcjlmQlFLWjF3dVJfb3hzeDFVN2ZOZ1p3VFVzRmVOaXl5cFZVNUpSZUROUHJpTlBELUhuV096QmxrdkVCak5CTFkwN3dWS2YxSm1ISHd3TDFEa1FYTC1Pd21BZml5a19qaWliYTNibDJGNzdDY1Bsc2hOeDZGbld4M1ZZX2RqTmw2djRYYVBmcWRKSQ?oc=5",
+        "veiculo": "CNN Brasil",
+        "resumo": "",
+        "data": "2026-12-19T13:12:18.000Z",
+        "secao": "politica",
+        "fonte": "CNN Brasil (Política)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.26913912037037
+      },
+      {
+        "titulo": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0tMdjVIbWlCLTI5azJiX3dPeF96LVVvR2NCU2dIclNzQ1dMbjktS0VXWHJfclgwWVY3M2FyU0lQWXpQNmxrRzYxMDZBd0JtaWh5QmhXY1JBaXdadWFUci1nbGpwWHFmNW1QMUZIQXdaVklac3dGUDc4R19rQTFfYmVyMTJuMElXN3dOQzFDMlZLUElfbzdnYkthcjg2WkhGMWdMclYxMWtUOThwRy1PSTZ0S0FHOXBneUHSAcgBQVVfeXFMUFBDREU4ajI1VUVhWnNTSWFHUThFZV9XSTRQbVQyd1h0NzVxbUYyZDVtLVphdlUwZGllODVYOVpiZWJMMk1QejU2Ul9rQjN1Uk1GdHlVMFpQRF9XTHA5QkdFUmZoMEdLR3dIalRBMmpzaVM3WEh3NUZ6X1ZtTlU3T1pmdGI1WUpzdzFjVHFTUng2MWtWcFlGcjV3RGVSSWxyS2lCWmFDcUNYUEVEbEpULXdBaEpDWEdWX0dGOUZlLTFwUXhYZkoxWnU?oc=5",
+        "veiculo": "G1",
+        "resumo": "",
+        "data": "2026-12-19T12:53:10.000Z",
+        "secao": "politica",
+        "fonte": "g1 Eleições 2026",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.18055887345679
+      },
+      {
+        "titulo": "Four more bodies recovered off Lampedusa island after migrant shipwreck",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkZxaG04aEU1dkNSVEF0dVB4bzlVSEFzZ3BRZ045Rkw5a0RqcmhlT2RKRVpPZXAwSDB1S3FOa0hNS19ad3ZpTlI3Z2pDVFl2V2gxSTNDYVZoRjJEWHZ3RlNiRDRWWUUtaW5fLTdlX0xKVFZ5UlpIdnhjc05NbWFXeVdIZDAyVlJDSUllSTFYbzdDYy01Ym1rQVBzVVR6aG5kVTRZcXFaOUdrNDhUTnI0QWNPcEpjUEU?oc=5",
         "veiculo": "Reuters",
         "resumo": "",
-        "data": "2026-12-19T09:56:09.000Z",
+        "data": "2026-12-19T15:33:20.000Z",
         "secao": "politica",
         "fonte": "Reuters (World)",
         "lang": "en",
@@ -1450,31 +1450,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.696185185185186
+        "score": 13.922071219135804
       },
       {
-        "titulo": "\"Há uma carta nova que vai baralhar o jogo\". E é o \"segundo evento político mais significativo\" deste ano na guerra",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc1dhV2Ntc01BeXlaTG9hR3BXeER3REZscDUybE4yR1p1ZHd0bmlaREUwOEZRdVVrQk12LXI3bldLR19JVEh3SWZ2d2E2YlJ1NFBxVXcxa3puVmRmNXB6enBEQ0RNX1JmZ0Z4X3Z6ZzlSM0xWd0ZFc2tSSUZiQUlCOGFjTGZmNWZXSmNlM3ZfOFZjR0FKVldINFpJR3c1clU2all1amZyTVFXYjV6dEFBUTA4cm5TYnhhZXJ6VjZET2NXc19IenRTZHBET2hYaFFDTmRsWlhUZTVGZGZPLW5jSF9UQWR2LVpvUFprYmNrRkVfT21tRkxvZ2dxVDRZUQ?oc=5",
-        "veiculo": "CNN Portugal",
-        "resumo": "",
-        "data": "2026-12-19T09:37:07.000Z",
-        "secao": "politica",
-        "fonte": "Mundo e guerras",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.608067901234568
-      },
-      {
-        "titulo": "Roménia condena ataques contra navios nas suas águas e menciona a \"ameaça russa\"",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMjhtY250LXNaTjVBdG92Qm1lMTMxNXotQnhFRXJsemk1bFk3cGs1MXNzUjk1NW9WSzlYZllsenhycFYxZUhyWmZkd25YSmRTNXQ0M1R6Z2NmOS1CMl9PUHQ3Q0JHRTJjSzJVMnRVRkl6REV5bUcyOHNuWjlrSEx2aVFQMW9ob01iaGE2QW8yWnFjUTRiQnk3SVExR21jbUYzbnE1VkF3ZnZTejZOVXVqTVU3bFY0cjFwcVlwTnBMNGcyVTVxWndleUZLNjFPVzAwSHhvRjE1Q0ZYdWI5VFB4enBhNzJ6TXdM?oc=5",
+        "titulo": "Europa condena ataques a navios comerciais ao largo da Roménia",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU0s1aWtpZWlsZFdKT1BlREFDeFZOUmFwZk5xdjRZMHFaRGpEcjZHcjJlQlFpWUdTVDRXLS1qcGlsSXA1Yl9ONlVpaHMtcTFRVHNGdjliZi12WlJPdUVpLS1CaDFORjV5RWZYSjB1Rnc4Q3RjX3FUQlczaXZ4aW1BZGxjSWwtUlU1S1VfOXBkaFhYSGZyeUk3NlBqT243V0FrUWV6UnFjOC05TjByZ3V0SWdYV0NTeHVPemVOX1hQSVBhZ1l5MUtSU3RVWVNqWmlmaWdsb3RYbnVhcmx5TVdhc3gzVU1qdnEtUGdqTTJTOA?oc=5",
         "veiculo": "SIC Notícias",
         "resumo": "",
-        "data": "2026-12-19T09:27:18.000Z",
+        "data": "2026-12-19T15:32:42.000Z",
         "secao": "politica",
         "fonte": "Mundo e guerras",
         "lang": "pt",
@@ -1484,14 +1467,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.56262037037037
+        "score": 13.919139120370371
       },
       {
-        "titulo": "US Treasury lifts sanctions on six companies and nine tankers",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+        "titulo": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
         "veiculo": "Reuters",
         "resumo": "",
-        "data": "2026-12-19T09:17:43.000Z",
+        "data": "2026-12-19T15:26:28.000Z",
         "secao": "politica",
         "fonte": "Reuters (World)",
         "lang": "en",
@@ -1501,14 +1484,31 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.518253086419753
+        "score": 13.890281095679011
       },
       {
-        "titulo": "Ataque ucraniano causa vários feridos na região russa de Rostov",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMzdxS19pN21wNXhzd3NOZHlkYUNVa3Z0eGFFTDJaNkxlc1BvX1FYdnJUTExXdDRCWGNScGRZZlpFVzhSZWtpaHFHU3J4RktocHhMZXpaTFhSLTdYYnA4eHNOMnAxM2cyd0FIVFpiT2MtVHZSVU1aZHZWbkZHRWlab0FFYURzQXROSHdWNWlZRHpLMFc2cTIzUG9qRUhvNWZxTTNPRTBlSFpsSWF6Zld6eXJBWUpvRURrREs5SkZDWjdPc1M3UEhXamZhWFZ0RF9CWHJoRw?oc=5",
-        "veiculo": "SIC Notícias",
+        "titulo": "Costa Rica extradites suspected drug trafficking ringleader to US",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ?oc=5",
+        "veiculo": "Reuters",
         "resumo": "",
-        "data": "2026-12-19T09:17:03.000Z",
+        "data": "2026-12-19T15:26:14.000Z",
+        "secao": "politica",
+        "fonte": "Reuters (World)",
+        "lang": "en",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.889200848765432
+      },
+      {
+        "titulo": "Rival de Zelensky pede demissão de embaixada e mira Presidência da Ucrânia",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1ZpOF9iWTF5TEREX1NkSXpJYVVwcUZCYVBhenBmdW1kZXFQTmktSmo4TWVaNDJ1QnZHUVdVUU5ZZ2hscGpXdWE3NkEwRVhfUUI4RUlLSUlRcmxGVjM5eU1CVWV0Zk5pamc0TWFHdHdjaWNUaGdKU05XczN6QlVBSzdlVXE5aEExX29qOUNVLXdLWElGdWdnbXZFY1VzejJacG0wdTVCNWxIbU1xMVJJ0gG0AUFVX3lxTE1UemNDeU1JeXdwazEweW5WdjUzczM1ZXhGRmdtejRJaVN5UWlHbC1aTmNoYTFnOHpfaWx0bzl6MDRlaVpTQXlwUzlhaUV3WDJOLW0yTVhFYUdWdF9SLUlNVnd1aU9xbE82TUF5WmJuZGF2aWNmOHEtRXBVc0Qxa1A0VVpOeGJBRzBzUFFyaUhtcVJtYjZUUFlEcmxkc28yc2JXVG9Rdi1ZRDBVQ2Z3X0RMSkV6bg?oc=5",
+        "veiculo": "InfoMoney",
+        "resumo": "",
+        "data": "2026-12-19T15:25:17.000Z",
         "secao": "politica",
         "fonte": "Mundo e guerras",
         "lang": "pt",
@@ -1518,14 +1518,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.515166666666667
+        "score": 13.884802700617284
       },
       {
-        "titulo": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+        "titulo": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
         "veiculo": "Reuters",
         "resumo": "",
-        "data": "2026-12-19T08:36:20.000Z",
+        "data": "2026-12-19T15:24:58.000Z",
         "secao": "politica",
         "fonte": "Reuters (World)",
         "lang": "en",
@@ -1535,7 +1535,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 13.326663580246914
+        "score": 13.883336651234568
       }
     ],
     "economia": [
@@ -1554,7 +1554,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 3,
-        "score": 18.43191049382716
+        "score": 17.096762577160494
       },
       {
         "titulo": "Justiça multa BRB e fundos em disputa com Oncoclínicas por venda de ações",
@@ -1571,7 +1571,92 @@
         "dedicado": false,
         "empresa": "",
         "dias": 3,
-        "score": 18.007604938271605
+        "score": 16.672457021604938
+      },
+      {
+        "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVW1pbWxvTW5hU2J5YVhNM3pZYVoxcHNBYkFHal92bXIwbnF0ZG00NU1UQV96UEhMLWZaOXk5d3J1aGxxZ3VEQ21fLVRmc3NfeUo0V0xld2FybUZqNk9hTzlMeGhBelJBclF6cTJPM0tMci1ZNnhCcWppWW40bHFWMmR1Z0NzZXp3a1BPU1NFZ2J3dWRueWNxWERMYjZfOFZDX0VRZlFYaGhyTFZSRzhRTjFxdHhxZ0kwRHotLUd0S1JnN3hmV1JscXRPalRDd0drdHBSQ096aHAxcVVGMG1nbXVmdVhKbXlkR0QyZkpHbkhqMmRTSmNUblluLThjTGJW0gGPAkFVX3lxTE9EYTAtQ0VuN3NlYXNWeFgwZWhtTEZaczNxb3RlOHlkQzBPQXdkVVc1d3lNOTJFUXZjd0VhblFjcm1MRTc1NkFqbGVSYUJibi1LZGh0NTNqNW82Qzh6cFcyOXB5T3YzSkhvVENyTkxzdUtHS3JpcHg0X0xvU3B6Y1JpbkpSLTMxd09PTTZDNk5kOHVVajRFVUhRRlhlTHVIMFRUQ1U4WVhXbXpmOWxjTWVMV0QtNnZEc2YzWUhCaFhCS0Y2cFRVTnRwdGRpWGQ5TzcyeS01Y0c1Ykd1THI4eEFWX2sxQ1dPaFFqZV9JcTZReXVnaG0yR195dHpaRnU1XzJya1V6cnFoc3h0TXNuQkk?oc=5",
+        "veiculo": "G1",
+        "resumo": "",
+        "data": "2026-12-19T14:55:32.000Z",
+        "secao": "economia",
+        "fonte": "g1 Economia",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.747071219135803
+      },
+      {
+        "titulo": "A persistente apreensão na Faria Lima com as indicações ao BC",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWFKNkEybnZlVUYyRXVUS014Zlpha3czVGJOVHV3cUFiUEIxWV9zMUpoTk9VNDUyT2JDQjhzTmFLbkIzdEJvc0U3VlExM2RZQ3N2aFEzQVlDMUx2Ny0xRC1yOUE4LUl6LUxBa2hveGRjR1JwN0dLMVc0d2pSUXRqMVJUX0Npdm5HdWk4UWRpeHo1WWJFYVdYSEpqY2p2Vi0zeGxCX3BsMVdGMEltRXBzRGFEQkJ0SVFmczhiRFBEY9IBzgFBVV95cUxPVGJvbkNQdFpmMHdwVjNtVmg3eFJSVGtCZjgxSUJtN2lpV2JrMWNYU1lLNjNyc2dTMFRHQ2ZoZS1uOWwyZHZSUXRRQVBWV0pkV0l2QUdCOVJHSkZKNWd4RDZKZ2p0QndsRmhLZHJEbzJ2dmFrM2w2bDZKc2lJWUQxSUxIWHNvT0NuOElkeDVhNEFXbGZBZmhQdU5rVms3Sm9Dd2k4cmE5WkFtLVJmMWkzU1hZajJfOTQzbXZUcUFUajhKck1PeTBuZ05WRWkyQQ?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T13:02:00.000Z",
+        "secao": "economia",
+        "fonte": "Valor Finanças",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.221453935185185
+      },
+      {
+        "titulo": "Sesc São Paulo inaugura nova unidade no Centro em meio a corte de recursos",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORHB3OWk3QnRWTkRXWVNHMFRzZzFTS0UtNW1jS0NsSE9pQzYwbHdfSFI2Zmt5cE03YnlNdEwwYTlUcVNBeVRfVXBnRzdVREM4QUhxNGl3Ynp1cm1Cb2tRbTJMejFUZmNQQjloUVFLTWs3Ri01ekxROF9mOTBBUUtYN1JiaGRnN3cxTHc0WnVLWDV6OXR6M1hIVWE3UGh5UlZWNmNwWXpGYktPSHdUS2h1V3R3Y3VxNVQ5bVgxTXE3cTBuNm5yQVVr0gHWAUFVX3lxTE1BcFhDejJCN1lUOTdXazlmd2FkWmd1SkV0VlFKTElrN3NreURwYnNwenoycnZoTy1OZURJX19FS1hkMWN4Z2poa281eVplbDFESEZQWVVjdzJNTmNNaXFXVVBjMnN5YjJURkZVamwxRWxwMHBwSDZGR1c0UUE3aUR5ZzNEV0ctVUc3T2c5M2NYX3FQaEREVVRieElIOERQUHA0cll3QlZ5SWVOMnczZTJ5YlFUR0IxQzJfUHpoLXpta2xxX1BHRlF1bnFkR2x0NzF2dGxaSkE?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T12:58:45.000Z",
+        "secao": "economia",
+        "fonte": "Valor Empresas",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 15.206407638888889
+      },
+      {
+        "titulo": "Análise: Arrecadação e contas externas sinalizam PIB desacelerando",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmQ2SWJLMzlDc3JBR3VJU3dYSEROX0xKekJEVHBFR2lISjJrZFJDWmlHZ3laQ0hiQnpIZ0RjSDhyOTFsdTBGY0JBODU1R2VRN2xnRFdXUTVWX3hYcFhTaFhPbGQxbnNXQ2xTN2xzQ0luamE0cXBEazN0NlNwakFiaVRqVXNOVTlLcUlRZFZTQ2RzM1hBOWpneU4yaHFMaTRLY2tpUjlwT1hfNjludmlmTWNoTnVBM2RSOGdJbkpR0gHMAUFVX3lxTE5Zem1ialkybXVwaDFwZVd1V043c1dILUhOb3lCSnJmSVNzbGFlSmhnYkttLWxMTjA4SGxyck1uTnp0Z0tiZHBHbVFUVjlab0lMOVZ0MkRfM0dEUWUzMWxDVTdCTHJVSTI2U01Nd0hRZFRURGhuR1ltaEFncnpHbEFMR2lXSGRNRDVMQWJsbWd3cWhlV3B4X1J0ZHFYclVKcjBuLV9fRTJ2bXNnV2M1WWdpRDVwVHYxMHNPaDZjdC1yeWFjZ1Z6dXBNam0tdQ?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T11:20:40.000Z",
+        "secao": "economia",
+        "fonte": "Valor Brasil (macro)",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 14.752318132716049
+      },
+      {
+        "titulo": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDNwVWVlS1ZtdHQ3b1ZLeXF0QWZvYU85SWxFNGM2SUNIcVNoSE5Pb19LOGhHN1ZicDFjOGxiQVJJMDRVZHlMN0I0V2t6dHVoQ2JncGNzMWkyQUFwTXhNRmhqOUh3Smh3eTV4OVpRdS12OVA5VG5TMGo0djRoU2hTdlluVEJDdFVBd09RVkhDMDBCc1NyOUdtQ3V0YVhuSFdLczQ3dTRnbVRUOFN1a1RtOVdOVHZRZ9IBxAFBVV95cUxQTmV3OHJTY0tueDhYMV9VN0Rfckp2US1JV3JpUUN0V3R6Nm4xdGNGcnlrQ2ZtSkxKNU9vN1FSYVg4UE9SMEhkUVRYdjJYMlp2Y3R2TERjWFAxNG52cGhEdF9mOGpGNlY4cW5wU0pCQUxzVTV3ZG1PRzVPaTN3bmpYQW9uWEEydzBzSzg3Q0ZQVDF4dkdrSW9CLVA4OEFmWHlOalFUa0QxUGVSXzRkbDMtVjJ0N0FvRWdYb2c2aXROb2duVVZv?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T11:01:00.000Z",
+        "secao": "economia",
+        "fonte": "Valor Finanças",
+        "lang": "pt",
+        "peso": 3,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 14.66126875
       },
       {
         "titulo": "Raízen conclui maior recuperação extrajudicial do país",
@@ -1588,7 +1673,24 @@
         "dedicado": false,
         "empresa": "",
         "dias": 3,
-        "score": 15.620027777777779
+        "score": 14.284879861111111
+      },
+      {
+        "titulo": "França mobiliza 70 mil policiais antes de protestos contra o custo de vida",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRi0xZE5Sb2JEU1ltZ1lZQXcwWDdWaXZSV0VsYXZ4ODhWbWJfb0VQNG1kYzYtaVpsUGpwRklJUTM3bEdWZUZRS2o0NGF3QTJTMXZiVEhFeUVGUzJjLXk1b2pTdUZwQjhIRFk2NG1ZMTZrVnhNdG5rMEw0QW43TmFySHd4cmdnc2JDdS1PTFR1dDZHNFBqb202djZ0MjRBTS1sckV0X29VNDItRDVOLWlwc0FzcEJiWE5uczBHd1h0TmZWZUVDc2ow0gHWAUFVX3lxTE5pWllkODJVeHFiNXZjdlpTUEdvVkZXcFQwZkp4WUlDZHo4QUtRNHowWXlaWFhOdXpSNjJjVVNwUERSaUVmM2o0dmtacjZ0dGg4dXNuMkVsZmJ1bVFIVjBqaVc2VmNKMGt3a21pdWFGOEJVazM2UE1uLWhnQWt4aWpjYlVDZ2VuVXJKOWUxOEwydklzMnkzOTB5NFkwVWROaDFvWi1aT1lHRWNQSG8zb2J0MTlyZF8taEtEQXhpaWxaSkNqZXV3UWlQTjlEd013QnBwQjFJd3c?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T15:34:25.000Z",
+        "secao": "economia",
+        "fonte": "Valor Mundo",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.927086651234568
       },
       {
         "titulo": "Com Bruno Soares, MadCap faz dupla com XP e mira R$ 5 bi no corporate",
@@ -1605,7 +1707,7 @@
         "dedicado": false,
         "empresa": "",
         "dias": 3,
-        "score": 15.23252777777778
+        "score": 13.897379861111112
       },
       {
         "titulo": "Indigo faz aquisição para dobrar estacionamentos no Nordeste",
@@ -1622,7 +1724,24 @@
         "dedicado": false,
         "empresa": "",
         "dias": 3,
-        "score": 15.186231481481482
+        "score": 13.851083564814815
+      },
+      {
+        "titulo": "Vance e Rubio se distanciam de Trump de olho nas eleições de 2028",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmV4eDY3QlhyQzlrdHE0MVkwNGRzUU5uOTQxTURLdlltVWc3ckl1UjhkVGU4SkxVcnRMeXBkNmZFTzlPbjhkQnNkY0tTa3ZpSXhoaUVvSkFjMTU3Zl9RTnJZM21CaENhRGJwZTJsdXFXRXRRd3BQQzE2cW9xbVAwX1hQa2ZQb2VhUzNOOURkcm9Qel91WXN1eDFMT1VyMEVTTHllbFBhcjRuNTgySGFhN0hQWjhMZmRIcWfSAcgBQVVfeXFMTmlvWUh4ZnI4dXpJR09CanJiTTRpeHNxWWhaMTJvVXBHa09qeEJlSV9OU2tQZ3B1MXZOeGJ6TzFGOEFXa0JmOEZfdWpFQmpQWkZoNzJYazJuYlVIYTVJMVBWY0pHeUdtNFpIcGtzczk5RElrYzJrRzA0dHFtSFBLb3RSci1MdjN6UVdMSGFHVW5Ybnk0eHpGVGRsNlpNYWhydjFoNWpjYmNvMGpRRWRyYVd2UWRwUGY0Y2FTQ1Boem1SWHlOWG16M0E?oc=5",
+        "veiculo": "Valor Econômico",
+        "resumo": "",
+        "data": "2026-12-19T15:10:06.000Z",
+        "secao": "economia",
+        "fonte": "Valor Mundo",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.81450949074074
       },
       {
         "titulo": "Chester e Fiesta: por que os frangos de Natal são tão maiores que os comuns?",
@@ -1639,14 +1758,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 14.602898148148148
+        "score": 13.267750231481482
       },
       {
-        "titulo": "China summons city officials over alleged sale of sick pig meat",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEZ3X0tPRXBkejh0UEZxUWE3TXp0SVJBMXhxVWFLR0ljcDJsZ3NRbW9FelZlakZBbHdISmdJUW1vUkR4a3NkUVdkTVl5U0t1X3JYbWtaOEJxOVNQb2MwQUxFQi1QQnZlQThDTFRsYWRxWVZQLWNscW1oLUV2ZjdjSUtGOG42NlZGZG4xRHpMUXN4RlQ2UFV0QlFDM3RkcWgtbHdhVzNnVDZGTDVKU0pkWkpsa3VMbHc?oc=5",
+        "titulo": "Graniteshares Autocallable SMCI ETF (SCA.OQ) | Stock Price & Latest News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00aU5CNWZnbFF3V0UtUjBDUndfVTBxMnNleTNIWHpwd0hfdUFOYTlJUFhwM2ctUHd3cVA0RVI4Q0RfQkZTd1djckdNZXU5R2NjX09OY19fN3I?oc=5",
         "veiculo": "Reuters",
         "resumo": "",
-        "data": "2026-12-19T07:21:33.000Z",
+        "data": "2026-12-19T12:25:07.000Z",
         "secao": "economia",
         "fonte": "Reuters (Markets)",
         "lang": "en",
@@ -1656,305 +1775,118 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.980444444444444
+        "score": 13.050697762345678
       },
       {
-        "titulo": "NB Bancorp Inc (NBBK.OQ) | Stock Price & Latest News",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1VDBfclRQejV1UTMyYjBfYU9iTTVGQ0ktRU1VYlU5UWdHWDNWSHhXVDVFSUZJZWFRdnFHMW4yRU1NNEhVaXhheGtlcEVFNlpoWjVEQk5XSlkxcWdVZ2E4ajB4NjBpZ1JlTGVmSw?oc=5",
-        "veiculo": "Reuters",
+        "titulo": "Startups brasileiras de IA levantam volume recorde no ano",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFdsRGhNSXJHd2taZjY2UUZrOHgxVTYtSTBFYkhPOGtWLTRhMFhrOE1ta1lnY1VVMDdWYzl5Z1c2R0NNQWM3TURob3pNd2JGeGxRZzNURndWbjJCYUFUcVhRT1VUNmMzYml3TUNTdlBvUHVGdVdjdzRnR2JqdThKOTlsNVo2SU5ZWmJDYndkdms5Z3oyZnpNMEhuSERTWXNXR1VuenJ4ek1LTEJER2l1Ukx30gHAAUFVX3lxTE55MGM3TURhQmlqV0dUUmJkVzJoZEo3OTVwTjV3VDFncW51WVVnVFRJNXlidVg0R29RdkwxS0YtRlpYd0xRXy11dnpIeEdwNlZrY05Kd2J4SUlESjRaYmJjRWh4OHdibFByb3FZTEVqRkxNOXIxZWlHTXp2LWVFc1F5VmQ4eGR4NUFsY1g2eHRpR0dFZ1Z1aXhVU0NSOC0tZHFsZUFYdEVLaS1QWl9sZ2k5YVNLZ2VoVF9vcW1tbnhVNw?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-19T07:19:09.000Z",
+        "data": "2026-12-18T00:15:11.000Z",
         "secao": "economia",
-        "fonte": "Reuters (Markets)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.969333333333333
-      },
-      {
-        "titulo": "Karbon Capital Partners Corp (KBON.OQ) | Stock Price & Latest News",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UR3FMYUl5QWNkdWlVTDhsTnBKRHIydHBZRTFLZHphVEx3RDl0QWQ5WDZLWlRpc3piWVp4bnlTNnIyNmd5a2pKa3ViaTgzeUFXazVyRThZNnM3ZnpKaTZTV1QtaFZ0ZEZiV1J4Tw?oc=5",
-        "veiculo": "Reuters",
-        "resumo": "",
-        "data": "2026-12-19T07:17:50.000Z",
-        "secao": "economia",
-        "fonte": "Reuters (Markets)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.963237654320988
-      },
-      {
-        "titulo": "Townsquare Media Inc (2T8a.F) | Stock Price & Latest News",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkejVzOHVqYnJpQTZ2Slo0YmZPT0I5R25oR3pCMUdNMmdKQjFCRnFtZVRtZmFfTl9XajRzQk52blJnbFdUTW9pSUxQVEZsVzFlM3hfT01UT3ZPMzltUXc?oc=5",
-        "veiculo": "Reuters",
-        "resumo": "",
-        "data": "2026-12-19T07:09:54.000Z",
-        "secao": "economia",
-        "fonte": "Reuters (Markets)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.926509259259259
-      },
-      {
-        "titulo": "5590.CHJ - | Stock Price & Latest News",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0lWdVYxN2VOUmFodVE0bjRVMzhSanRaRmZVZHdhLVVmb29nN3NzcnVLamZBLVBrcGs2VmV3UjQtbHlFUk9WUEZBR0FpTENxZk54ajc5bjFINXZRQ3JpZHItMTFuakFxRUFRVkpSb2s1Rm9wUG83bFpOZVByWlR6cTJLRDViWlBVS01EWXpwNlpjdw?oc=5",
-        "veiculo": "Reuters",
-        "resumo": "",
-        "data": "2026-12-19T07:05:50.000Z",
-        "secao": "economia",
-        "fonte": "Reuters (Markets)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.907682098765433
-      },
-      {
-        "titulo": "VÍDEOS: Últimas notícias de Economia",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1NaYzMyN1kwSGhFWDFsTjBSU3hSQWIzQ1RYNDgtUUVyM3J6Y3E2M3o2YlhvaFJZTENSOVZDczJ5SkJUZXFtNzVDVjlLWERoRTRXdG9hc3FlTU9WSlJkdHR2VDIwZFBBZ2Vza3BZVndlT2dpM29meC1jakh6LWpYT0w4a1Fsd3M?oc=5",
-        "veiculo": "G1",
-        "resumo": "",
-        "data": "2026-12-18T23:50:00.000Z",
-        "secao": "economia",
-        "fonte": "g1 Economia",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.889935185185186
+        "dias": 3,
+        "score": 12
       },
       {
-        "titulo": "8125.JSFx - | Stock Price & Latest News",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kVm9lWldiNFRGSkxod0Q0cVNLMDIyejVhV1VxbEpFRXh2clR2VXpIX2ZMRGlQTTV4QkE5Zm9UblJaWWhPUlRsNlFEMnVxQTludExGaHlyNy1IdGFoM3lMb011NF9EaFpORDNneDkzUl9YN0x2aUZYa0R6dnM?oc=5",
-        "veiculo": "Reuters",
+        "titulo": "Sueca SKF compra a ‘Tractian catarinense’ por US$ 110 milhões",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSENGNkRtenIwNE1JYjRWUnA2SHhQQlVuNngzM3l6Wk84NFlCS1dfR3pzVHp5V3JJbElyWEFKQjNuZ1c4MTU0bXRSX2p2QnhCc252T2J5S3NoZ0U1WjE2UDZGWnhpMDRsVFF1OGUxSFRIdWxUXzRfd3cxbG9xYXFiNlZONHhVX2ZzNGpTNmdFcDZSRGo4UkV6YzRLSFM4RFA4LVZva1dDUXZNMUVuNGk0bzZZONIBwgFBVV95cUxQdGlEakhQcnUxY1JFRnNpbHlvNWs5NVVGRXZGbzVrOFJ1Vkt2Y21ZY0FyY0tRRjUwd3JFMGlocXJSdzhvTl9namNoMzNaY25aTGltbHl0UEhZdGFnN2V5NmZIRUxnTmVFdS05YVo1MXZaRVh5bzhMUDZ1b3NPUm9VbVh0QVVKSUFxNGotakVVQ2FfTHZOVDAtNUlFbnZMUmxoUVBSYUJmOFc5UVhtQU9IU01jTXlmWlktaUxEQmdsazRrQQ?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-19T06:47:35.000Z",
+        "data": "2026-12-16T16:55:32.000Z",
         "secao": "economia",
-        "fonte": "Reuters (Markets)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.82319135802469
-      },
-      {
-        "titulo": "Febraban elogia medidas do BC para ampliar a segurança das transações financeiras",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVphY0hWS1pLN29VQnZFckhxLUMzb1NyMjFUY1BOaVIxNUdoaVlrX3VkS0JvVm9PcVl3bHU1T3FwS3hQZXdrWFBuU212QW1vS01fWElZbXNxN2pjREJNaUQzTzNWQXUxOVI1d2FRcFNkSHJITHVXNl9FRklYSHVScjVqa1lHcldBaWdjLU0xRHU1b3VlV0N5SkRuUmVZODhPZmRRNEp6MUlRWGhWUW1CQXpWc0hiMGRfRU5Gd0pyTjBnUEpBdVJPMTA1anZuc2g1NGfSAeABQVVfeXFMUEdBTjlYM3Qzb3FraGF4cTZrbVVfYkl3a0N0MTBZc0dFS0U1WXBnX2J0WWROLVRTQTdHV2paMDJ6b2dJR1BiUkczeXJnUTV1SGRoZlFkVGp2a1hxYVZBcVl1N0p2R2Q4a0ZkZ0tCSkd3ME1TZElCRFB2c1FZLXZsNTJMU2FEd0tYMF9yQnJoMDJLNkVXZElTWUdKQUxzWml2dDg0QkhyLWRWUnNfVExYZ0ZlV1lPZHJCc3NxaHg4OUlFZ2s2WEg1N0lVUU1idFVHZDUtNDRvejNnNVhDelFkZnQ?oc=5",
-        "veiculo": "Valor Econômico",
-        "resumo": "",
-        "data": "2026-12-18T22:38:26.000Z",
-        "secao": "economia",
-        "fonte": "Valor Finanças",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.558608024691358
+        "dias": 3,
+        "score": 12
       },
       {
-        "titulo": "Luigi Mangione é condenado a 35 anos e cinco meses de prisão por matar CEO de plano de saúde",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbHR0UmUxOHVtVG40V2NhSm5uLVhvTllSM2l0ODQyTjJFblJSdXdnZ0p6d3lxeHo2alQxcHJaaEU5WTROY29tSDRhVFNWc0RnbVc0WHZBZGlaNjJsSGdTS0NHOUZvdDdWYnBpTVFlMHo5bDhYNzVWWnJ5WjlZOWFwNzBMa2ZwNnl0TWEya0VWODZzN1RuckZrRU1hM0NSY1JxSmpuTnJLalBXb0dHekVad2RTQW54THlacDhCcnlWV3hWNmt0QlZEOGN4UEdKNHVSa2RKdlhyUTRtcVR4bjNz0gHuAUFVX3lxTE1XWFA2ZkFiTlZ0NWhDV1llVmxXY3ZiVVg0NE9wVzJHQ3ZPTXJTcnJ1Q2xHVDBWZXprT0tsMUJ5WERKSUZFVTEyOUhJMkU4NEdaaFdFT2hEcGNpRHZJRXN1MmprcFhCN3JoN2xEdHpwczd2YkYzZDNzci1JWjRRbVpsYXVPMGtCbjBtNFFzRzFLRE83dU9vVE5nbzg4RGxYNEZFa2pCRGFVblVIbkZxZHUtNUdvS1ozZGtoT0pnblFaOWItQVlwTGtRTjJlQThQaXBld1F3eFNxX3R4WDlJVnV3UktzcjhwQTJzMGRTN0E?oc=5",
-        "veiculo": "Valor Econômico",
+        "titulo": "Após ano sob pressão, Cosan ganha upgrade de analistas",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjdwVjdodmQyUzFRX0M0YnpEa2FXTV94bEdoYS16U1FFek12VTVZeC1lTGk4b2F2QmtQNkxQUzBRWDNRU1lBbDRJUFVlbk1QVG1pQW5GN3JwdldPSnpUVlpuRWh1dFZDT3hJQXBYRC1MN0thMHdpbWVmME9ORk92cFp2X0ZOOUxjNTdMaElkdkx0RWlf?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-18T22:27:42.000Z",
+        "data": "2026-12-16T17:52:48.000Z",
         "secao": "economia",
-        "fonte": "Valor Empresas",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.508916666666666
+        "dias": 3,
+        "score": 12
       },
       {
-        "titulo": "Bradesco confirma Alexandre Glüher como substituto de Trabuco na presidência do conselho",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLTcyal9nRGpwSFJMM0NNZ2Itc1Y5NzExZkFQUzVZaFFhYXVlQU1uai02UW9kR09vRGpQZnhGRER3MThXam5oUTg5WjZQdEJPcUFxWkkyU0pTcDZvaW43a3Zpb0Y5NGotMFdrZ3hCQzN5OHZsU3F2V29OdkVJQVhvSzVjYnB0RlpDaHdHYUw2aGJRa1pIVzFaNzBpdVNSUGdsRzVjdmNfdm55Z3ZKenlJMzltVmV1bVhzV29mOFNkaW5kU0hrZmxTd3NCaTRkYzYzcjIwazFhZUhZUFXSAeoBQVVfeXFMTTNEMWZWUEZsNDM1d2tycER4c3RwYVpkQ2I5ME4xY3NWZm5RbmI2bEVaYml6bjZoREpRcUY1bmx4a0cxVHpvOXRzeWFKQjFINlkydjRpRlI5MHBqZ09jUktoQjd2SWpCQi1aU1VhU1NSN0Rab3VUN1lOWjhHOFBVSWVuaUo3b3BUb0V0MlJGMjFMMU1LalR4UEtuLUJWR1pNRnlQMUc0SHlLd05VaDF2eHZQYlFwcFp4bkVteEJjNTIxU0g5bEt3bkVKTjNKdlhCVEF0a0ZDbENtSnBtVFBKYzV4Sk5DTzBSTTdn?oc=5",
-        "veiculo": "G1",
+        "titulo": "Mubadala fracassa em OPA na Kepler Weber",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFJKUVFZOTB0N0tHR1NNSDdWTmlEOTcyUjM4RkNxZ3BUeGNqd1RSQlFINWptT1RuZ3MyMUg4M2NudW5aSnNWdU0waU5leDFkWHRFQmk1bFQ2cEl1OXJiS2NBRk51WlNOOXA4UzZWb2padnFMWjV6ZDZDTDkyOEJuY1I1TkxJSk04RlhfcmgtbzhuUkhLYTBvUnFoY3JTWXVLMExCM1hyNGtIUmZr0gG7AUFVX3lxTE5mX3poVDF2TWRkc3plZDF1SU43U19KQlExSmZWYkMtREhwVnpLd2Z3anRNSTFTX0g3aG5rS240eEY3WDRLcEpUa2lnNEUyNFVVVDFWX05kNmdvQmRiUEJqc1o1WTkzNEk2d2FpU1B4blhuajVZMWxVbG9jSi1UODR3c1c4M2Vqb0xHcnRCVHY0MjRBbnJjcFU1RTZYV0x6b3BCal9DV1ZLY0tHcGIxM2FmM2RsMEk3cFBzZlU?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-18T22:17:47.000Z",
+        "data": "2026-12-18T00:11:30.000Z",
         "secao": "economia",
-        "fonte": "g1 Economia",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.463006172839506
+        "dias": 3,
+        "score": 12
       },
       {
-        "titulo": "Acidente com Cybercab da Tesla expõe riscos de aposta trilionária na direção autônoma",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeV9uRUlIM1pzVW5MaTE2bUg0TGNHcjkxQl8wa2pOYTVfbzJGTy1ERkh1QWpZZEtZUVJjV1lWLS1ZS3k0Z0pETTdPWkhxNnIwOEprd05vRzBnSkszSVdKa0Jxc0l6RzFXb3NUTlNrWGhKZWl5OW1mTnRUcXhEWGI4Ml9lckJTdVFkb1ptNW9VTEluUTh2ZHNCSDhfRW43SzdhU25USFVkVU05S2lPa0s0LVVLbE1yanZ6M010WWZDNDRjNGk3UldORUJ6dnlQbE4tRUZzTWVxYktqelXSAeoBQVVfeXFMUHlrdFJfeU5WdlpmZDVKeVNvZUlLbHJTS3RVYVhkQVRQZ0ZQSHpwYmdLc2pQS3JxSC04R29XMm91bDN6NnNQWGw0ZDBpcFI3R3BlLU16SFl2M3h0eC1JcGFLa2puRHE2TVkyR05Hd1M0SXRzcmpDYzlUQzZ4dmU2OGtITTNaZEY2RjZJWFJPcGR6c3hicHZRblFNTEw1RlJ1SzRkYnBGaUlwWnF1b3BubXRwOEZncVRzLW1NZDJpUk5MdExZaVBrWHltMUU3TVR2b3VxQkZzOXAzanBwQ0JHa21fWGUzVk8wTmxB?oc=5",
-        "veiculo": "Valor Econômico",
+        "titulo": "Ternium tem derrota no STF, mantendo vitória da CSN na briga da Usiminas",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQzFUdUU3ZGM3WU16QjFabGQteUM4VEcxenFlQ0NRY1BMNGdpU2tYNDFOUVZKUkVDS19lQmxLY1FLZE1LWkpSc1RJX2hJVUN6ZnFoUGc5aG9vZ2Vpc25yRGRNV2FkYkpqXzE0ei1rWnhOblhoZjJLb0dhTlZSRDE5V1h3VEo1bXBwNVA2WUNTT0VRN09nRVNrQm9sbkczSUJLTV81c2d4eFMwdEtsUzhrLS0yNnRoRVpDUjZIR0FkY3Z6RzBE0gHTAUFVX3lxTE5KN1RsMVpzSUp2TFplYWdwWXJBc0tCZWdMak80dnBNeGUxdmZTSHExdjZST19IN0JiOGtQMUZ5bkVKdjNqeVphd0dHd3lINDE4UDV5Yk4zOGxoZkpidzZuVkRWamo1NktqQTVnM0xac21pSFZZTzF0b3dhTEJ4WEROaUF6MXhfdkdoMGlHaTJsUEMwRjRZZ3hFWGNhbXV3eE1sR3FxODluNjZGdTdCMWhjanl1d0oyT2tvMGUtN085Wk44WGE0bDItYjZFRGs4M1Z3T3c?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-18T22:13:34.000Z",
+        "data": "2026-12-16T19:16:30.000Z",
         "secao": "economia",
-        "fonte": "Valor Empresas",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.443484567901233
+        "dias": 3,
+        "score": 12
       },
       {
-        "titulo": "Petrobras recebe terceira sentença favorável em arbitragens movidas por minoritários",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUzBCZG1rODh4aHhiaUg2UkFQWWlRcjRIU3NVcjRnOG9raEh4WUFQV1VTYzhJUlpqZFZhRDdGNnJYU1dSMG5YVVVhTkdsbERzV3NYcUhDSW45d0toRVNmblFZWWFhM0psbTI4ZS0tQ1R6VktieHMyelRWWTRDUGRIdVF3c2Q3TThJSXduU2VVZklmcUtzS1kyR05OUUEtTEkyRWQ5Y0RSNklUQ045WXdJM0pyZUZLUWw0Rm42UHc3UEVRZDNrbkxJbElYalVQZVpuUEJLWGJUYWtZQdIB6AFBVV95cUxOTjRHVDU4VDNHQW5mZFpqckJZX3FzZFFKd1dfck43UVZnb2gtamVFY1o2Y3VGcTNjQ3YzdXJuY2lUMldyVWIweHVFQXd1bFZFcXRTY3pOUU5xVGxqUndLZEpDX1YtS3JPUnZ5d2p6bFZjQUZib1BCLW4wcnJTVXV3N3BxRTFBVWRmQTNDMWd2QlJRRzVLanRMdGdVdnlZYVBpTUlOVTFpMThBaXVfYkVpbEhuUXBUay1uaHpja2xBRkYzMXRNLUVRT3RzRGFlSDVnSWd4djdTUHNUNzRpR0pTWFVkTEJvb01j?oc=5",
-        "veiculo": "Valor Econômico",
+        "titulo": "Baunilha do sorvete da Bacio e das iguarias do Tuju vai à farmácia",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1lOa2psUjdmN2JkOXI0MkNnSE9JVldaYWVOZ2NPWUdhdF9YdDVla0tuRG1vOGdCZUlJelMtQ1hBRWFuOHM3UlotZXh6MjNLZWNyNUZqR0NDemVBM0JfWGFQa0hZTFJRSWg4RXdQamxRS2F6SDBzazMyTVRYcjk1NnF4MVgzdjZwTUNCRUV5aGRxQ0Z5SHlzNlp4c1M4ZVpNdXEzYkhjLTRvY3E5SWJHU2toOXZFUHUxLV9fU25sSUnSAc8BQVVfeXFMT3lIT1BnNWxlblZaWm1yWWVVSE1FQTA1MV8tSW94djlWcmJNN0I1MktKbFIxZlV4cXRoclY2SnAyY1FHc3FQdjBuUXNSVFZLUzlwM0VhbHJOT2ZuU0otMUxPX2JRQ1NIVEZBTktBWFZOaFNLWnlNaGMyVUZIUHFmR2twOXdqcWVRUS1KNFZXek9PTmU4Z3JTTzJzOFBvbGtzOF9ERy1vdzZvMElzNjQwdk52LW1HSUpqRXJ3NF9wX2g1dUZLMVNaUnpJbHJUSktN?oc=5",
+        "veiculo": "Pipeline",
         "resumo": "",
-        "data": "2026-12-18T21:58:20.000Z",
+        "data": "2026-12-17T11:00:01.000Z",
         "secao": "economia",
-        "fonte": "Valor Empresas",
+        "fonte": "Pipeline (Valor)",
         "lang": "pt",
         "peso": 3,
         "setorista": false,
-        "destaque": false,
+        "destaque": true,
         "dedicado": false,
         "empresa": "",
-        "dias": 1,
-        "score": 12.37295987654321
-      },
-      {
-        "titulo": "BB Seguridade vai destinar 100% do lucro de 2026 ao pagamento de dividendos",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNemFzd1phLWxrQldqRFNWVmxaTm00MF9Ddm1uRjluSXVHOUYtUElKR2QyS2NqSllXTDIxQU5STjZYYUphZnVJcFhma2UyamF6anhTanUwZ0p1TVVjWGNNWDFPTWcxVGdpaExwQU1PNjVSLUxmSW5aUzd6M2NPenRWWTFvRnZKTjNEMzh2ZEpmeDdiMkNfSlN2cnd6X3dwaXIxWlZZbGxMaXJlbEMyclphUDBFbC1ZU2FsMG4zLXpsRnZSaUhSb1o2cktLVWdHVFZRY3lvWEdR0gHkAUFVX3lxTFBBNzJBTzVEVFNVYnM1TGxzdVJ2ZmNkNjBZLWVhYkJ1d3BHZzRDRllqbExWaTd3d041M01NSTRUc1FkdFZVWmpRWEdKZEtWRnVyR0FDT2ZYaERrWVdCN01aa2VFOE9sbFBVUGJMRnlyWlVuZjJWcmN5TEVWcnQxcHlsRHM4b0VVQ05tY3pmSFoyUzc3cmJjM0ROcnFOdnhOWG44aDc5Tk5ET1VTaURqa0xqZWlpQklwamJrN2dxTk5CeDRlQzB0X09obTlmbmhWRTVDLU5nY3g2ME9lRUZkSmhOeFRUcw?oc=5",
-        "veiculo": "Valor Econômico",
-        "resumo": "",
-        "data": "2026-12-18T21:55:33.000Z",
-        "secao": "economia",
-        "fonte": "Valor Finanças",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.360074074074074
-      },
-      {
-        "titulo": "Conselho de administração da B3 aprova JCP de R$ 925 milhões",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGJUUnFoVXdiSndUeWF5Z0tNZnQxMWtubjdWSVFoeUZBdVF6U1RibElnUG8tS2R1QTN5d3ZlWXJ4eHgzR2dnSnhDMHJoeXhLVk16dmprMXpmVjA4VmN1OGktQlNaZXczRUtDTVJTRTQ2QnNpWmQ1S0U0Wm5Gb2xPZVN5eUpzNGVwUUk5bWJVOEJaQ3hlOXpTR0lhUXZoaDVMNzBTeHpYWGpVaXNBYWxuRlhaRWTSAcMBQVVfeXFMUG1XYklSS3Z6SjlYd2VKNktxbjdhWlFpamZuaG1iRUVTaEgwUGI3SGpDc3VqTUJueHBIVEwydHUybEJ1OERGS2t1d3hPanhZR0FCeV9Lem9QdHhtZVlycnBuQkhnYkVRdzREZTFnTUZwUWxHM216TjlaNzFraHJwZ1VMRXdoWTdpZ3hqM0w0Q1Q5eG1Lel9hcmhiQjM4SDV4LU12VEFJUmhsTnkxa1ctZ0ZKVmRGaFJPNmdJb08wMkNxVWVr?oc=5",
-        "veiculo": "Valor Econômico",
-        "resumo": "",
-        "data": "2026-12-18T21:55:28.000Z",
-        "secao": "economia",
-        "fonte": "Valor Finanças",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.359688271604938
+        "dias": 3,
+        "score": 12
       }
     ],
     "varejo": [
       {
-        "titulo": "MPMG encontra produtos vencidos durante fiscalização em supermercados no Norte de MG",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWRieHFCTVF0UVNvOElReC1DaFE1SEUyVExSLWdKUkxvamFCTjhMSHNDcjd5V2tNSUhXTV9JRk1mYTA4NHEwZ0k0Z2Ytbmo0SXhFbEdmNHVrb2JQdWQ4SGlTb0tnWnFaZWlGTHdSMXBnLVpfOFdIdDNRNGdSVFlvM3ZlMml0aVFLNzhQWGkwdi1XSFkwcDF1NzJJWHItU1V5eG1TWGJybV9oZllwQzVvWlJlYWd4S3h3OVp0UGJQUUZoV0IyT29wcjMwcXBZN1FIakh5QXV4dw?oc=5",
-        "veiculo": "O Tempo",
-        "resumo": "",
-        "data": "2026-12-19T10:14:46.000Z",
-        "secao": "varejo",
-        "fonte": "Varejo alimentar Brasil",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.782373456790124
-      },
-      {
-        "titulo": "O bacalhau de supermercado que te dá menos chatices tem 52% de desconto - versa",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWUtZ21OQnl0Wk9SOEpWRFpIU1cwUHNZblBaWkpiS1EtYUg5eXBkajd5VnZ1LS01MVdkYy1SM3M3YU94YWRaY2FtZzNRV3BBNnFvcE03b0hvZEtYTzFoVVgtRk9uSTRuNXVDbGJJOThPR0RnckZSYTJYX2tCQ19XY1J4N2Y5bl9CQi1lQkJRVGh2Yi0tLXJxYmFHVmZKeHVTdGhTUGNMQkJmLURuanZNTUYzbi1lU1hTZnltN0Y5blEzLVlKem1YeFdaTV9oOUF1Yk1wLWZB?oc=5",
-        "veiculo": "versa - lifestyle",
-        "resumo": "",
-        "data": "2026-12-19T09:39:03.000Z",
-        "secao": "varejo",
-        "fonte": "Varejo alimentar Brasil",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.617018518518519
-      },
-      {
-        "titulo": "Seiara Supermercado Econômico: ofertas do Final de Semana (17 à 19 de dezembro)",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkZkeUpCcGhmTkszNjhHenEwdktCZU1oRThRMFhTcWFFZkpKbmdOUUZ6U3Nla2lKeFhHUGl4Uy1nX2x6QXlPMlI4NHY0ZkEycVpuWmF1MkJtMGV0eWItV3pwbzRiUjNzUlpfOGlkNmJraXJTVERXNzMzN01wdGg4cERFU0ZkTWZHbURFemZscG5yU3JMYmp5YUc4akp2cmFWSmNxNEdubkpyMlRHOXM0bHV1VUtqS1JSS3N1Z1FYc3BFWW04OENIV09RaFIxNGQzd0p2VTZ5NNIB1wFBVV95cUxNOGVGSElEUmFYeHZKbXF1alVwdGlHdmQzM2hSMERzR1dkTVJBWG5ZQU5uN1FwckFhYmI4WHNPWDdJNTM2eVFZUE5EY2FSUHdBM29YQW55THk1aTVtTFRRSmk4TGRhampGUkJ3R2FUdzZnUEdJek5RTHkweFdDSnAxaF85SS1aVE9VQ1ZORF9kd0NKamcza0pIOE5PV3NKTXZfcVc4bUdYc2ppM3hqTnNKNWFEUjktLVZidHFzU0ZwZ0lKN3ZGQlJXTlZZNGw2cHlQaWM0ZXdlSQ?oc=5",
-        "veiculo": "Cassilândia Notícias",
-        "resumo": "",
-        "data": "2026-12-19T09:32:17.000Z",
-        "secao": "varejo",
-        "fonte": "Varejo alimentar Brasil",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.585691358024691
-      },
-      {
-        "titulo": "Ataque cibernético antes do Natal dificulta reabastecimento em rede de supermercados australiana",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORzIyd3JRaWVwOFE2Ui1rbm15Y3o0REQyU3hZdUJtYmRMblJzclpBOFk4WTg2MFNTZHN6YXhyVl9vTUVWQWVDSzVlOUVVbm5reFNscDl4ZVBwU0d1LUI5YmRQZ1FWYlptRkpRQlJTOHNTQnM2YmFRd1BweUpFYkdZaGhIWFl2bXR2RnpPU2hodUxnRWdraXlJMldnUlM3eVpZbjdmOHZqbUprZ0hDWGJnal9NRkd6bGxCdnJwQ0tOMmlkRW01SDBNLUFZbkhrX244ZVRVZ2szaHFhSUNNdks3Ym51WFdWLXBUNmtJYQ?oc=5",
-        "veiculo": "Tribuna do Sertão",
-        "resumo": "",
-        "data": "2026-12-19T09:19:27.000Z",
-        "secao": "varejo",
-        "fonte": "Varejo alimentar Brasil",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 13.526277777777777
-      },
-      {
-        "titulo": "Cesta básica chega a R$ 728 em Petrolina com alta de 8,18% em novembro",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbGxpdmM1TWhtVW9aU2RGdFFwQ3pqN3QyOWtnZWVhOXRiRk9RZHgxX0xkQnh5QnViNEtwZFpsU2Q3a0JISXdnZHR1bE1xVzRKMEhXZ0NpRHltZ0dESDRwMWV3LXNSRGNEaVVJazlSYkZYNFVUS3kyY2RKTlVRMk1rUWZxaloxT3l5NFAzSWw4WWplaFFMaHdHM1g4Y0lzUTZoc042UEl1MHpBcWp2Sy1VQWdCUnczZzYtOFdQRjFHRTdoUlRBOGJ5ZlAxZVpCemk3a0psSjhObldZVF9kYkJHQkVlSGjSAfMBQVVfeXFMTUVkTUNSZlFQRkNNSmdsWlMzYnpyTUNZOUhvYnk2SjhWWVdvZ1VndFNOcjdNemNRYzVUY0pkZlI4anlPdHdfYnZ2c1JvT0JkTkxTelBlemc5RkVxenFVV1BreG4tbVl6VFZKUldZQ3E1LWloUFlnVVdhYXczVXFqRmdCUEtNUldyeUZ5WTBwZ2RVdnlBQ2VKLUpVR2dMbVlMWFhXa3AzdlZfWW80UG16VlZKamFkU21lQmtyZGZ5OUd1dTFUOVBXQm1OU0RQcTIzSmo3WE4tbk5PQ3JoemZOVjVoNWVtNHJnQUc3Sm15V1plN0pn?oc=5",
+        "titulo": "Campanha Natal Sem Fome já recebeu 23 toneladas de alimentos e entregas começam neste sábado (19); veja onde doar na Paraíba",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQM3g1dnlaMEpSV3phMjRQWEdxNjJPMjQ2MC1XNnpDY1BqakoyVU9Nc3VTTFZNdm1RbE5ZVnpIODBoOWptdGxBaVJJM0tINVYzVm01bkpjNk55XzY2Q1l0V0pUTXJYakZiRUxtV1A5cG1tXzZBZFNkbFVqUWZ5Rk0yaFpjcjF0UnAwRnZLRUFESGgwLW5QZHBqcWs1Z2tUenlFTThIX2tTeEFVVnFxSXpXUTJDUUlaRHR6YlQ1MjNQbUpBMWJoQzlqbWxUcFhUY1lwaGdTRTg3XzNNSVJwX1BSMTU0S2ZwTENVbjM4VmgtNU1OSXVJQWQ5NTU5bWtKTUxZSVdnXzhvMnFGZ9IBmAJBVV95cUxQZ2ROZkxWckVOYXZPN0dFQVY2dC1NdDRJUEx3REJEd0gtMWdHM1dlTERCZlJIdUdWeEkxRWhiVlhjdHowUDM2d09GLWk4SUstTHIzX0hQQXh2MlNCNWtSQ1VhU0M5YWp4QWI2RzhqeV9MSjc2V1FNZDdtdUhSQ2ZudTZTeHF2VnlBc1dGSF9hb2tuTmxaSXFNMTNCTnh3Y2JJaWFWY1F3WFMyZ0VGdzVndFk1SC01UDBMVzhuYjc3aWljYndTZHNQaWlEQV9yaDdOeXhORTBEWFR3aVdHUkp1QkdGY0VVVTJ0X09GTl9sZHJISTFiWTVqMHRkMjVBUkZETlBoVFRFR2djd18xNmFPMDlod1Q0c3pG?oc=5",
         "veiculo": "G1",
         "resumo": "",
-        "data": "2026-12-18T23:24:10.000Z",
+        "data": "2026-12-19T11:18:09.000Z",
         "secao": "varejo",
         "fonte": "g1 (supermercados e alimentos)",
         "lang": "pt",
@@ -1964,14 +1896,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.770336419753086
+        "score": 14.740666898148149
       },
       {
-        "titulo": "Supermercados do Ceará faturam R$ 11,64 bilhões e ampliam presença no mercado nacional",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOVE5RDlxRjJOYTlKTkxfNjFEU0lkWWpKUDlFTDVYVUdiM0dMU1gxTUZzVU9WZjg0RWJ2dTFhalEyQjFHaHM5NFpGNmlndGRrbFc2bUNnU1ZDLWVBNTRYZ2hQblpvMHI2cGkzY285bHBrR01JamQ5VEd2YnV3eVdvUmtVU3lBYnFSSWhxRmJpSEZQWUhRX3AyRFRZeWxLWWpKZzdCcHBhWjdHRFhiUElvWWwydXBCTlZ1ckYw?oc=5",
-        "veiculo": "O Estado CE",
+        "titulo": "MLB protesta em supermercado de Natal contra a fome; Fecomércio RN divulga nota de repúdio",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV1dDQXQtamNTQ3U5b3BjclAxV1V0RXpGZnJ6OWdpXzZ4cDNtWXN0a0REWi1PSXhnU1dkV1dPS01jTnFHemF5a09UbVVrQWdMNEFGZS14T0pnUWhUT0dFY0hBZUlTS1pJMWlYT0RMS1hKV3NPVzliRVg2bVVJQ21UNGxnYnp5azJxa0xoNElzX05VTW0xMXFUbXhURDJpUQ?oc=5",
+        "veiculo": "Portal 98 FM Natal",
         "resumo": "",
-        "data": "2026-12-19T06:11:00.000Z",
+        "data": "2026-12-19T15:41:00.000Z",
         "secao": "varejo",
         "fonte": "Varejo alimentar Brasil",
         "lang": "pt",
@@ -1981,31 +1913,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.653824074074075
+        "score": 13.957565046296295
       },
       {
-        "titulo": "Justiça do Trabalho proíbe rede de supermercados de usar Natal e Ano Novo como folga de escala no Pará",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT0NMeVJtY2REZHFxVDNXNlFVSUVLMk42RERPeHVXNVZnWW9KZlVBZHc2T1JGYTBSbWEzekJvc3ZqakdZeEx3WlRPRFlJMDR0MXVYbnFqdnJ3SnYzeDc3V1haX0Q3cDM4WTIyQ1ZSQUVXZzdwWjlmRzNDOW5HYTVuOGNUT3dqYUh6bmNCOTBxa05hbE9IUjJ0c0ZCaUhWUW5semF3MHJJVlVlRThYZkwzY01aSlUwTXduZDJEazlCRGFSNnRobmxEUnpIRzgxSUtCTWlwamhBVklvT0Ftbm9MbnMybUhac2xKUmUtT9IB-wFBVV95cUxPSnF1eklCSEw3ZDZmQk8yMVRGZXl1UGNFTzlwY2FjNmRaeG5ObWdsVlZRYmNXcTRZbkJJWEdBQ3hzb1pRb2YybXl6THpReTBGUlBQZWZwRWRablZOQ2ZLMXJJZWZwaThTNDB3Q1JnVjhDZ2Fjc2hkenhPTEltdjVFN2h3S0ZtQVU0dEMtVnp1QkNub25CNXJzQnhWQkxQeXl5VF81WG0zVExsN2J4aHJlUTVEbEdva3RoNU1ELW45bVRKYzd0Mm0tV3RVTW1SQlo0cE10LUxwLWJ1MkdCLUlTaWZmMEVhcmlFcG13OV9QbGlJbHVkTHlCcndnUQ?oc=5",
-        "veiculo": "G1",
+        "titulo": "(Vídeo) Manifestantes ocupam supermercado em Florianópolis e reivindicam cestas básicas",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcV9ZU2piR3dQa3czVHYxSGpNTDhVaGZJazFGTUJjLUxQekZCNUtoT3QybWdFX3F1LWE3bUwwTnhPOWRuX3hHMVV2NExTZ1dxbmNjdzBlSC1PRXM1ZHBBUG1sZDZUS3dlWmdJdmxnQWhVZXlJeDlFaDg5V1g5Q3JTTUdYR0hqZmF5UDZjUEZlcTdEcUxXaUhGMFczQ2RPMmtLZ0pFa0REOHRFdG9FdzVvajNtM0lJVHcteXRXZkdiVzVxZw?oc=5",
+        "veiculo": "HC Notícias",
         "resumo": "",
-        "data": "2026-12-18T22:25:06.000Z",
-        "secao": "varejo",
-        "fonte": "g1 (supermercados e alimentos)",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.49687962962963
-      },
-      {
-        "titulo": "Supermercados reorganizam turnos e folgas em meio ao pico de vendas do ano com a escala 5x2",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjJUcWhhendfeERSMnVHQTdpZHpmQUlndHhjU1haQ2JFdlVPUF84VDVnQm1Md2pwUllkdWoyb1N6akpOWnN2XzJrcjI3XzlwNHBIY3oyWWpOUWhxRlRLSFRGT3phWVFmb1FPd2pHVmlETEtXaWo1V25OVGhxNUM0ZWptQ0pudDBUS05rR081V0dSQ0FFZkJYQ2FhT1c1OFJyb04wczBBWHU3clh6SGRtZnRTN0g?oc=5",
-        "veiculo": "redeutv.com.br",
-        "resumo": "",
-        "data": "2026-12-19T05:10:00.000Z",
+        "data": "2026-12-19T15:32:00.000Z",
         "secao": "varejo",
         "fonte": "Varejo alimentar Brasil",
         "lang": "pt",
@@ -2015,116 +1930,14 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.371416666666667
+        "score": 13.91589837962963
       },
       {
-        "titulo": "Supermercado Dovigi investe R$ 6 milhões em segunda unidade no Rio Grande do Sul",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON0ZocFJlanUtTl93U3Vrc05GaHBEU01mY05PakMyRmIwZ2NMLXJad1ItU18zOXQwYXpweFNsNzFRZk9EajlfX0hUSzVnRzMwMjBCdjZidm9xYTB3bzZCSjlxdkhzTGtrUVpOcW5saFQ2V25VYkQxVnRQZnNDZFV1R0Q1TG9ScEc3dUMxaGhJWTRQanI1NVFYYmRoNlRwbl8tdUNYS1F1S0lQOTBVd1c3ZkY5dndpNTYxa093eTIzMA?oc=5",
-        "veiculo": "Giro News",
+        "titulo": "Justiça barra grandes redes de supermercados usar Natal e Réveillon como folga na Bahia",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcW9IRThDWjBDNUVPUWJHTzRTM2x0bEd4X3kzVklXeVdVNzVvczlkdU5TTmdYZXUwbHlCeVR0d0RzNUpiYkNQdDJBTEI3VWlFRkJ6VGZoV0ZJT0o1ZnRNZlRpamxTeS1RZmRfSGZTblowQXRiSVdicTVVNDNpZndSZmZHVUN1ZDF2LXgtTTJPWmNzTzEtZGdHTE5qbUljMVpMSU1PRnlpY2JwajZZRXhBWGhNS2s4LW5oTVQ5Y3NjSWXSAcgBQVVfeXFMT3JnRXRFUzJoaVZFTkMtbFFHSnZYWTQ3bEdJSzNZcVROWmtiZGpCMXQydGkxSTN0TDBkRS1uc3premZQWE1kZXQwTXdqNUY3TzFUR1JGNTFqUzNmbXQyTExWU0tRdHlYVnc2blZmSEZXNmRSVHhZY1ZBS0w0cTkwdkgwV19icGs5MndjUzRNY1hqTVJxRTdCSjlKaHZMRWNGMW0xYmEtelE0TjJ3Y3JsaDFkWU8xeExWTmtvaWRzTXB5bndmSUpiUko?oc=5",
+        "veiculo": "A TARDE",
         "resumo": "",
-        "data": "2026-12-18T21:12:08.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.15907098765432
-      },
-      {
-        "titulo": "Vitória Supermercados inaugura nova unidade em Manaus (AM)",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelY5RVdKeDh5SmpnRjNtd1ZJMy1KcE9nbDJ1LURoYUM1ODBoOHpxMlBscTVxREpQTUtKSXNIbjczMEF5dnotYUItS2JRajdnRGhhMEloZ0pUa2Q1UGxxOUVmRWlwNG4tNlBQTmMyWmxrZXNDbmFKMVl1ZXc0d20wMmFoRGNaTmtjdm9tRTVFRVBVdU1jUWc?oc=5",
-        "veiculo": "Giro News",
-        "resumo": "",
-        "data": "2026-12-18T21:12:08.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.15907098765432
-      },
-      {
-        "titulo": "Drogarias Catarinense e Preço Popular integram e-commerce ao agente de IA da Meta",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUw5bnRRUk1xNHpHc3o3SDhReTJvWVpOLTRNbHNIaWhVdEZ3N2FuUTlDSG43eTA5cmRlejdzNXN6S0hBS3p0WDNWZnhIdEY3YjZRNWkzeXhrbnJLRG9Rb0lHdFdPa2ktODlrWXBZQnlrQ1lqRDNWOElGSHJRVmsyM0NxRUVlOVQ5em1mNEhTTVdqbVdabzY3MnRsSmpMNXFsV0o3QklINmllSTk1MVdFRi1NWWlEM3g2TGZvNw?oc=5",
-        "veiculo": "Giro News",
-        "resumo": "",
-        "data": "2026-12-18T21:12:08.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.15907098765432
-      },
-      {
-        "titulo": "Ibá Brasil inaugura espaço no MorumbiShopping, em São Paulo",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDNJakZxYjVrUXo1ZEtJU2NoOWdjZmo3Mkx3c19ZYWNYUDg1VTFwUWlDUHRsYUxhLVZrSHh2MmJSaERSWDJtdHlLOV9mMmVmekVlVVh2cXV5RWJyTlphUFU2NF85SFNqY0dnZHVndS1SQ2NWN1NESEQ1SHJaYWVBUGNRUjFfZmpmbjRQQnVwZVhDN2lKbVVLQzNYNA?oc=5",
-        "veiculo": "Giro News",
-        "resumo": "",
-        "data": "2026-12-18T21:12:08.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.15907098765432
-      },
-      {
-        "titulo": "Galvanotek registra alta de 20% nos pedidos de embalagens no Natal",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2R3bXROZGx6Rzg4NmVvLWZXWUpEYmk3ZXNkdzUyLVlIaWdhOWVPWVdRVFdPTHpuTVhnRTVxWnh0STYxUE5YN25FTHNXdF9hRHg5aHBqbzV4dHNEWHBHTC0yZkk2c3AwNFNhLW5VM0JNQ29pRFFEYWd1ME03UzNKdW5pNG9QNFB2MkxtQWZEdkk3Z21nZXZKT2lLMnNVaUR6WUE?oc=5",
-        "veiculo": "Giro News",
-        "resumo": "",
-        "data": "2026-12-18T21:12:08.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.15907098765432
-      },
-      {
-        "titulo": "ABRASORVETE prevê alta nas vendas de sorvetes em 2027",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObi1RR2hTWUt5T1ZZTDFaSjliVFZPUUtFd3g4Q0VhU2dEeURHV2tDZWowVWJfZk9PTW5JNzE5WjF3TW1saGYtbW9KTW8zYWl6OWYxOGxFVVB1ZnFrOUluVUg2SjI2SlJhVnNlOE5JMlJQeDY1LVRFWV9YOGN4OThTT0hobnF1b2RkcHhGOE5n?oc=5",
-        "veiculo": "Giro News",
-        "resumo": "",
-        "data": "2026-12-18T21:09:37.000Z",
-        "secao": "varejo",
-        "fonte": "Giro News",
-        "lang": "pt",
-        "peso": 3,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": true,
-        "empresa": "",
-        "dias": 1,
-        "score": 12.147419753086421
-      },
-      {
-        "titulo": "Ajudante de Padaria I · Aldeia da Serra - St. Marche Supermercados | Vagas",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcGhKNmlBOXJnXzhhbS1mZWJYX25TOWZiU1JkNzNtOGJQSktEM0FCOE4tT2t5VTY5Rkc1bXpPMmVSdF8xSy1tLXJzRWh1VkF0cC1kd3lKcFJtLXh6aUQtbzc1ZXFsUkUzYnVQeTI0V3BzQnkxUlJhS1ZKR08tU1g4S19tc2xGVWk2T2dZ?oc=5",
-        "veiculo": "jornaldebarueri.com.br",
-        "resumo": "",
-        "data": "2026-12-19T03:52:21.000Z",
+        "data": "2026-12-19T15:31:49.000Z",
         "secao": "varejo",
         "fonte": "Varejo alimentar Brasil",
         "lang": "pt",
@@ -2134,10 +1947,265 @@
         "dedicado": false,
         "empresa": "",
         "dias": 1,
-        "score": 12.011925925925926
+        "score": 13.915049614197532
+      },
+      {
+        "titulo": "MLB protesta em supermercado no Recife e cobra cestas básicas para famílias em situação de fome",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXBaaW56d3hQTVdHbnJrNG8xczdLT1FEelp1X1RLNWVFVlN2QW1HLXJ1ZUYtQmlEZTluVE52aEFSSjEtWXVUVVNVZG9kQnFpbUZPSFRSS09NcndaMmliblF3TkdnckhTaXRUYXdkZ3BPdlRoWkx0dWI0RVpkd3I3NGtVbm1idzhTUEs4d1FJeE5jNmI5WXVtTGJiekROVF9NRlBpV0NrVmdXbmF0TnEwb1hucUYyYk56b1gyS1lpZjlpeFByakNrOXNrZV81VjFOdmJySF9qd0F6VkFOLVkxWEE1VV9TMlgxSXE4ZlplRWZ2cThHcU1IWjlB?oc=5",
+        "veiculo": "Diario de Pernambuco",
+        "resumo": "",
+        "data": "2026-12-19T15:26:36.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.89089837962963
+      },
+      {
+        "titulo": "Supermercado aciona PMSC após grupo de militantes ocupar local e exigir cestas básicas para o Natal",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWZHSjhZTTNGamVRVm5TdTd5R0ZkMTZxNTV4XzgtOEwtaXVId0p2X0N0eWRkU3Z5RXdFRWdyT2YzVDFZNk5IVVVxUFFTaTRvNnZEcndDVWxXWS16SlpDVFVESk9YZkdzcURpdlpoMXBPNXJ2MXByQnk4WlAtdjU3VW5fdmYtQnRYN2V2TkhqLWV3V0RuaWVvZm5VcUZqUGpmMXdlV0hDUTlDLXYt?oc=5",
+        "veiculo": "Jornal Razão",
+        "resumo": "",
+        "data": "2026-12-19T15:26:03.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.888352083333334
+      },
+      {
+        "titulo": "Movimento Natal Sem Fome ocupa supermercado no bairro do Umarizal, em Belém",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcTU4ZHNGMFY1Z0xoMTRUWWNlMkdfV2RSQ3hHclRlSUliUlBjUWMxQmNnWE1SWU92aFlFaE1lZmVQdERRckJIOEVjY0JLa21wUFl2WFk4Y1A2VFU1MFZBV1RXbXZoNW1uSVFJMjdEUDhDSXZZSVVoTU5KcnQ5SVAxR2F5U2tFcXppUmNQZG1vaWRzMk5FY3Ytb0V0ZVQ1WDltVm5wbWFGaTRSd3EwZ19ya0FfUXFQZw?oc=5",
+        "veiculo": "O Liberal",
+        "resumo": "",
+        "data": "2026-12-19T15:20:16.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.86157739197531
+      },
+      {
+        "titulo": "Integrantes do MLB invadem atacarejo em Neópolis e cobram distribuição de cestas básicas em Natal",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTFQcnF0M1BCQXZ2aTgtQVV6eHREZHhoSmtGM2hYdzVGcV9tS3V2eTVHdUZxVWJzaHRuY1lGOU9XeU01Mm0zR3ZWZDRrQmJvMEx4THNoN1VKV1BhakdLMnlKZFByLWc5ZU5NT2ZpZ09tS3lmUDR2NDJtY05YM05GSjJDcW9Da1VBV2VqczY4UndRQWNtbml4MFZISm9yZzJ3Sko3RXlxMEZWZUNENkFydWhlV1lBRHFtT1Rzdw?oc=5",
+        "veiculo": "rnnews.com.br",
+        "resumo": "",
+        "data": "2026-12-19T14:51:53.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.730173070987654
+      },
+      {
+        "titulo": "“Só saímos daqui com nossas cestas básicas”: militantes ocupam mercado em SC e exigem alimentos para o Natal",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT04tcEZ3ZEtfNFRZRVo0bjk3djZ2RXdkZXV3WHp3cGMzbi1ia3hnVXMyTU9OdG45UktBUV9fNnRRa29RdXRnYkhtV1c2bDVDQkxFSE52TDh5U1h5UGlyRUsyUnZYVEptcWpUSGhIT25BbC01UlM1ajNEUkdsU0gwY3d4cFVGT0dPTTFBZEZTMkJrQktwYWMxZGltU2psSXM?oc=5",
+        "veiculo": "Jornal Razão",
+        "resumo": "",
+        "data": "2026-12-19T14:35:34.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.654632947530864
+      },
+      {
+        "titulo": "Paraná Supermercados realiza neste sábado a campanha Panetone Solidário para o Cristma",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemhHOW00bzlNTmh5UzFnS2pTejhkaEdDX0VVT3VVcDhMSWV1WmlkSC1teGE2em1Ua0NJSEdzSWJBcmtuTXJKb2c1d0VYZzJTYTJfRmowVnJkN2tLMHJ2R0dBNTJKN1Q4TVFPZEM1RnVUdHptcWRIRnBLaG1GTFZuLXY4XzNwaklpaXlpWVd1TVZXclh6U0Ixck1ZMlJOZFRRY3lGUDlCcW1WM0FCZUdwYzhHT2pHYXJhMWlOUjU2OVdVSElBeTBEUGJFTjBRQQ?oc=5",
+        "veiculo": "Tribuna da Região",
+        "resumo": "",
+        "data": "2026-12-19T14:32:56.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.642441589506173
+      },
+      {
+        "titulo": "Começou o ataque: Invasão de supermercado na Zona Sul de Natal tem protesto por cestas básicas",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ19KcDVGWkgzbmZuLXV2NGxpWnJnclVJT2hDLVFLcFN0NUlGWVlVSW9GSlEwdGFLaXVhb3drUUNHS0RyQWI4NkpCeldSQTVjZlJWSWVYZHVES0pGaGVrajNxQ2dLR3d6a0lOcTA0SDFNYTJVNVFHWUZRMG1zWjg3enA4V0JucDgwbU81VERleUNfalRiSlBzUGtYZjQ3NVd1UzE2X0ZzS1l0anFlSklYb0VLY05DSlJsMnIwV09FSENBZw?oc=5",
+        "veiculo": "Blog do Robson Pires",
+        "resumo": "",
+        "data": "2026-12-19T14:27:57.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.619370601851852
+      },
+      {
+        "titulo": "Funcionária de clínica é detida por suspeita de furtar produtos em supermercado de Altamira",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWU4wLXhCLXpSekJ3TS02bEZCbkN0SU5qaWp4QXFvYllFZUg5T1Y1UmYxYVVyb3VRdHhrc01VQ3Zkbk84UUg2SDhUSUtFS21GR2VMS2hzVHo1R2ZJX053YVBRcUFnb09qU3BHdTNtbGljOTJwYmxBVzkwU3F1QXB0WDlJcGticmpzZGFqS1NJQ1p3a3ZNRm9aXzdZLXdBTnN1eXRlTi1JTjUzc2E0ajZHRUxadVdpTllldFNn?oc=5",
+        "veiculo": "A Voz do Xingu",
+        "resumo": "",
+        "data": "2026-12-19T14:10:02.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.536423070987654
+      },
+      {
+        "titulo": "Sinop terá vacinação em supermercado e shopping neste fim de semana",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVU1RTlByYjA0TmRnZFlVRWRpOWhPeUJwUGFTWGJWR3l3VDlNZm5TdDlrV0lPdERpc0tnQkRyWTlPUGxQQzY1VVJ2Z0hOdUhnamJzZUZhcW91UFRYZExrbU9oY290dFE0bUR3bkNvZzB2YU1obmh1NUkyVmR5X2J3bGlWNWhtMDVINmxkU3c3N0lGN1VnNVN4dXV4cUtFdDl4UXpiSlRTS1FOeGFDQm95TFA3SWZkRDA?oc=5",
+        "veiculo": "Fatos de Mato Grosso",
+        "resumo": "",
+        "data": "2026-12-19T14:02:00.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.499231712962963
+      },
+      {
+        "titulo": "Manifestantes do MLB invadem supermercado na Zona Sul de Natal e cobram entrega de cestas básicas",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWxZOFBKcU1FUWJZeTlrZ0hzbTZENHYzYktwNUNjX1FuZzFtWkY3OUpFeXY2ZFFZLVd5YW15eWhqOVdKbFhsXzVkV1Vfd1dLUjZPeEV3T1hsN1EtZnZ6QklraVFmRnJ6VjNJVnN1cVgwRUotRy1FV1ZhaE1qd3V6TmVnQnhtRmp3N1lTRlpRVVRVUEh5b1FpaXVKS19COHpZSTlRWnplTlpJSWxWMVpKZ08tTVZhb0N4dkFNZWlGT1dOU0ZuMDR2eDlQMXN1bWc?oc=5",
+        "veiculo": "Tribuna do Norte",
+        "resumo": "",
+        "data": "2026-12-19T13:55:35.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.469524922839506
+      },
+      {
+        "titulo": "Funcionária de supermercado é autuada por suspeita de furtar dinheiro do caixa em Gravatá",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPenh2bDFwUDVrMmdmRU1mWW5lN2FicFV3ZlU2YXg2Wkh2WjVmeUo3SW5XdUVranJoWEx2TGFPN0VHcVBtZlFEVjRpY21VT2wxQ21IZHN3T1NaVmtLbVp6N1NkcUYxZVk2MUxaTnVCUjlsUDl2YkNkT2pJM1NvWHRmSlp2enVpek1lMXVwTGhjS2FfTm5zalZ5SEQ3M2VQMXFHVnpnT2NXRmpNenQ1ZXJmZVJRbG54aEdYOUxfMlQ3cVkydw?oc=5",
+        "veiculo": "Pernambuco Notícias",
+        "resumo": "",
+        "data": "2026-12-19T13:51:33.000Z",
+        "secao": "varejo",
+        "fonte": "Varejo alimentar Brasil",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "",
+        "dias": 1,
+        "score": 13.450852083333332
       }
     ],
     "fornecedores": [
+      {
+        "titulo": "Motorola Moto G Max vs Energizer Power Max P490S",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4LUp2RlBIMTNwS3dVU2tpMGRWR3ZKMWNwTTVuWDlOcDE1UDJRTDlqNUktWmNSZEEtVkgyNVBlWGs1eUR5ZEZzMzFiT19BWDV6NWVZem1fU2NfeFNZMXdJOQ?oc=5",
+        "veiculo": "TudoCelular.com",
+        "resumo": "",
+        "data": "2026-12-19T13:44:44.000Z",
+        "secao": "fornecedores",
+        "fonte": "Energizer",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Energizer",
+        "dias": 7,
+        "score": 13.419293441358024
+      },
+      {
+        "titulo": "TECNO Pop 1 vs Energizer Hardcase H500S",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MTzN6V0xGN1RrRVBvMFp6SmRVdmJQckZ6NzVGNUwwckJwZ0JLZXd3OERXODJTVkp6V08xdGM5Qi1HOV9HWXNrT21VdFNqVVY1WnpJV2d0MnFlMnNBSzBZ?oc=5",
+        "veiculo": "TudoCelular.com",
+        "resumo": "",
+        "data": "2026-12-19T13:44:22.000Z",
+        "secao": "fornecedores",
+        "fonte": "Energizer",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Energizer",
+        "dias": 7,
+        "score": 13.417595910493826
+      },
+      {
+        "titulo": "Blu G71 vs Energizer Hardcase H240S",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5scGJ5STZoYzVQVEVFbmlkWEpLSkRwbHo4c2Vjc1FUY0I2OFR2WnNERndoVHZGZ1RRV2oxeC1yLXFJbTNYS1NvdWdYUXY1dG1oaEpnR3VzRmhqYzlmbURn?oc=5",
+        "veiculo": "TudoCelular.com",
+        "resumo": "",
+        "data": "2026-12-19T13:38:58.000Z",
+        "secao": "fornecedores",
+        "fonte": "Energizer",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Energizer",
+        "dias": 7,
+        "score": 13.392595910493828
+      },
+      {
+        "titulo": "Nokia 9500 Communicator vs Energizer Power Max P20",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yVlpYZ3NaS0pnNURybHVheTU5VjM3a1c0SVNrWTkxb0oxTG1TcU85bEFPb09jamI1V0l1VS1wVmQwMVpVVFNSSU1abkNDRE9rOGJfVjB5Wk9JM1Vtdmc?oc=5",
+        "veiculo": "TudoCelular.com",
+        "resumo": "",
+        "data": "2026-12-19T13:20:20.000Z",
+        "secao": "fornecedores",
+        "fonte": "Energizer",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Energizer",
+        "dias": 7,
+        "score": 13.306330478395061
+      },
       {
         "titulo": "Nestlé probes cyber claims amid a reported $80 million pay-or-leak demand",
         "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9wSEhhOFBQdVVJN0dGQzlyN1owRHBSS0ViMWxJaDBZUk1jV19FVGNWQXlja2pXblgzRjlDOFhKVlhzU3li?oc=5",
@@ -2153,7 +2221,24 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 14.548885802469137
+        "score": 13.21373788580247
+      },
+      {
+        "titulo": "Pra fazer estoque! Protetor solar facial Nivea Sun FPS 70 por menos de R$ 21 com cupom Amazon",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDZXY3MyZ0xHMVBEX25YTDhqMGowc2hVQV92WWF4eklpN2FXbXpFclRqTmJwVTQwU0k3TXhJVlNHdE5sX3NBQUhHVXItSzdYamlYb21ob0tiaWdZU0ZMOTRMYURWUVBCbDhUUUliQ1lmSmY0TVdlWnQzREZiLUM2M29TTzJaU1FMMUZONE8wV1NxbDhYS1Y0UXI2VFlXbG9x?oc=5",
+        "veiculo": "Melhores Cartões",
+        "resumo": "",
+        "data": "2026-12-19T12:58:09.000Z",
+        "secao": "fornecedores",
+        "fonte": "Nivea",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Nivea",
+        "dias": 7,
+        "score": 13.20362986111111
       },
       {
         "titulo": "Nestlé faces Dec 21 ruling on THB100bn Thai damages claim",
@@ -2170,7 +2255,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 14.45937962962963
+        "score": 13.124231712962963
       },
       {
         "titulo": "Nestle (Malaysia) Bhd (NSLYF) Receives a Sell from TA Securities",
@@ -2187,7 +2272,24 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 14.23407098765432
+        "score": 12.898923070987655
+      },
+      {
+        "titulo": "Creme Nivea da lata azul no rosto: o que ele faz de verdade e para qual tipo de pele ele não é indicado",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnZkdTZud0t2Ul9NbmJNdXI4REMyeGtyM3FLcTNPZUtjZ1VURTlZeFJKZ3BwcTlfbU5uNXNBdVBUV3B4blcxVXZtQnh4bDJoVmZhTUdmUUpsM0FmOEZhQkRZT2l2VHZBbGtFcEFCZ0s1S1lNY0d0NTk5RjNpRmZXQVpoVFZkTHRNelE5OTYxM0FQZw?oc=5",
+        "veiculo": "Catraca Livre",
+        "resumo": "",
+        "data": "2026-12-19T11:24:00.000Z",
+        "secao": "fornecedores",
+        "fonte": "Nivea",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Nivea",
+        "dias": 7,
+        "score": 12.767750231481482
       },
       {
         "titulo": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook",
@@ -2204,7 +2306,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 13.997111111111112
+        "score": 12.661963194444445
       },
       {
         "titulo": "Nova fábrica da Nestlé em Ituiutaba: vagas e impacto",
@@ -2221,7 +2323,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 13.68299074074074
+        "score": 12.347842824074075
       },
       {
         "titulo": "SM Hotels taps Nestlé to expand dining options at Pico de Loro Cove",
@@ -2238,7 +2340,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 13.625891975308642
+        "score": 12.290744058641975
       },
       {
         "titulo": "3M India - ​Radhakishan Damani’s portfolio: Top 5 laggards of 2026 and stocks that bucked the trend",
@@ -2255,7 +2357,7 @@
         "dedicado": false,
         "empresa": "3M",
         "dias": 7,
-        "score": 13.299425925925926
+        "score": 11.96427800925926
       },
       {
         "titulo": "3M India Trading Window Closure January 2027 Explained",
@@ -2272,7 +2374,7 @@
         "dedicado": false,
         "empresa": "3M",
         "dias": 7,
-        "score": 12.922342592592592
+        "score": 11.587194675925925
       },
       {
         "titulo": "RHadioCast: a inclusão de profissionais surdos na Nestlé Brasil",
@@ -2289,41 +2391,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 12.880675925925924
-      },
-      {
-        "titulo": "Brown-Forman Corporation (BF-B) stock price, news, quote and history",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMak1uOE5MbHhkQmVjczBsRHhFbzVvbndRZlh5anNHNWFMYjhkbTZpYnpqU3ZPTFVwYnBYVnc4WTdaaHpFWnRJY25JdnZMVEU5YXc?oc=5",
-        "veiculo": "Yahoo Finance Australia",
-        "resumo": "",
-        "data": "2026-12-19T06:40:51.000Z",
-        "secao": "fornecedores",
-        "fonte": "Brown-Forman (global)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Brown-Forman",
-        "dias": 7,
-        "score": 12.792018518518518
-      },
-      {
-        "titulo": "Energizer Energy 100 vs Meizu m3 note",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UUWlnemZRbl9kZE5TMm5WSms0cEFLTDRDaC1wdmRfX3RhSU5WUEk5U3NmQVBfMDhQZTNVLUU0UnN5UUowOF9NaG9GMXduZHFVQVF6c01jV1JpSlc0TTZR?oc=5",
-        "veiculo": "TudoCelular.com",
-        "resumo": "",
-        "data": "2026-12-19T06:22:27.000Z",
-        "secao": "fornecedores",
-        "fonte": "Energizer",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Energizer",
-        "dias": 7,
-        "score": 12.706833333333334
+        "score": 11.54552800925926
       },
       {
         "titulo": "Vendas totais da Nestlé Portugal sobem 9,3% para 625 ME em 2021",
@@ -2340,7 +2408,7 @@
         "dedicado": false,
         "empresa": "Nestlé",
         "dias": 7,
-        "score": 12.571030864197532
+        "score": 11.235882947530863
       },
       {
         "titulo": "Beiersdorf and eurozone defensives draw focus as borrowing costs return to view",
@@ -2357,41 +2425,7 @@
         "dedicado": false,
         "empresa": "Nivea",
         "dias": 7,
-        "score": 12.490552469135803
-      },
-      {
-        "titulo": "Reckitt Benckiser Group plc (RKT.L) latest stock news and headlines",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYWxHVTFSUVQyOUlib3hmelRiWGwyRHdfTW8wNkZOdVFiRWdUOVd2RThvaXdXRktPTFFHY0Fkbl9UZkYxclBCTWRoTXlIZ0dhMlVaNkRyMDBjdw?oc=5",
-        "veiculo": "Yahoo Finance UK",
-        "resumo": "",
-        "data": "2026-12-19T05:35:00.000Z",
-        "secao": "fornecedores",
-        "fonte": "Reckitt (global)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Reckitt",
-        "dias": 7,
-        "score": 12.487157407407407
-      },
-      {
-        "titulo": "HMD Skyline vs Energizer Power Max P490S",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16UEN3WlU0SDQxZENzVVdUSlU1WkxKT2dWUU8zcFIzTXB4YzhXMUVma3dmNnFtWjExcmhVUkxmNG1ETXBWU2dfeGlYbUM3dy1WaGdBVnRqNzQwUlJTdHJJ?oc=5",
-        "veiculo": "TudoCelular.com",
-        "resumo": "",
-        "data": "2026-12-19T03:53:19.000Z",
-        "secao": "fornecedores",
-        "fonte": "Energizer",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Energizer",
-        "dias": 7,
-        "score": 12.016401234567901
+        "score": 11.155404552469136
       },
       {
         "titulo": "3M Gains From Strength in Safety & Industrial Unit: Can It Sustain?",
@@ -2408,41 +2442,24 @@
         "dedicado": false,
         "empresa": "3M",
         "dias": 7,
-        "score": 11.923654320987655
+        "score": 10.588506404320988
       },
       {
-        "titulo": "realme X7 Pro vs Energizer Hardcase H550S",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FRFBpWG5ZWlJNU2VFV1lJeHo0NF9aaElCSUxnYXN1T180elBxUTBXYll5MTU1QlVBUjhfYjhtZ0k3eUFBV1drTGc3NXV1eDlTUzZlaHNEMEg1ZlhRc0JN?oc=5",
-        "veiculo": "TudoCelular.com",
+        "titulo": "Haleon Pakistan Limited (HALEON.KA) stock price, news, quote and history",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NOVBoZTgwQ1g4QWM4LXAzNDl3ckZKYTJHMWpFc0VkV0YyYlJ6OXR0aHgyNlUyVUZabTNCazFXS1ZxQU5PeXJqODJzUXNFdDR5c1UzcnYzd0Y?oc=5",
+        "veiculo": "Yahoo Finance UK",
         "resumo": "",
-        "data": "2026-12-19T03:11:08.000Z",
+        "data": "2026-12-18T22:36:28.000Z",
         "secao": "fornecedores",
-        "fonte": "Energizer",
-        "lang": "pt",
+        "fonte": "Haleon (global)",
+        "lang": "en",
         "peso": 2,
         "setorista": false,
         "destaque": false,
         "dedicado": false,
-        "empresa": "Energizer",
+        "empresa": "Haleon",
         "dias": 7,
-        "score": 11.821108024691359
-      },
-      {
-        "titulo": "Energizer Energy S550 vs Redmi Note 17 Pro Max",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lamZOellzdHZtUzNRUGRnVTlaZjl1eEFCZHpDUV81TFdLdEdHZ2R3NG1SUG5VRXRrWnhaZjVxTjZPTHBYTHhrdnUwLU1GV2J2anJiYml3ekRSLTNnQ0Q0?oc=5",
-        "veiculo": "TudoCelular.com",
-        "resumo": "",
-        "data": "2026-12-19T02:44:07.000Z",
-        "secao": "fornecedores",
-        "fonte": "Energizer",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Energizer",
-        "dias": 7,
-        "score": 11.696030864197532
+        "score": 9.214355169753087
       },
       {
         "titulo": "Reckitt (LSE:RKT) Stock May Be 35% Undervalued On Cash Flow",
@@ -2459,7 +2476,7 @@
         "dedicado": false,
         "empresa": "Reckitt",
         "dias": 7,
-        "score": 10.154132716049382
+        "score": 8.818984799382715
       },
       {
         "titulo": "MRS Hidrovias e Bracell firmam contrato de 14 anos para transporte fluvial de madeira",
@@ -2476,24 +2493,41 @@
         "dedicado": false,
         "empresa": "Bracell",
         "dias": 7,
-        "score": 9.988854938271604
+        "score": 8.653707021604937
       },
       {
-        "titulo": "Haleon Pakistan Limited (HALEON.KA) holdings",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZUDU2Q2VBeGpTdExWbUZFMXphSV85NDVWVnJtdE00MG90RkZHY3FmbGR2eDdWSzEzOHNGajlkcW1fNFJadk9KWVVEbzVsM0pWNEFDMzBNcGo2ejRvUUVqU1J3aW4?oc=5",
-        "veiculo": "Yahoo Finance UK",
+        "titulo": "Comgás fecha primeiro contrato do Mercado Cativo Verde com dona da Nivea para abastecer fábrica em Itatiba (SP) com biometano",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdGp2cm1ZUFlTTHJCdm1vdVlYbS16MVZnQTUzQnNlaVhUUlJ3M0ltR1psdkdrc0Q1b0Vna2lwZk42QUJ3OTQweVNWZDJfYjh5Q202STB2MFhEREhYemtyMjBFblZXM2N1RHFoRU03OWNWcmdhbGwwSlloUWNucm5XX0liVGV4R0c2M1ZyX3RIU0IwMXhkUzdueVl0Z2RHcl84NWdiRWdvRHlla2Q1cGhtWkxoSVVUamVpT2NlNDNNajh6Q2ZsbUdHUlEzRzlsY1QtMVpWSE42ekJiYzh1UHJUSlZLRk9KaFo4UXpQUWlrdld5SUlwZFZr?oc=5",
+        "veiculo": "CPG Click Petróleo e Gás",
         "resumo": "",
-        "data": "2026-12-18T19:42:23.000Z",
+        "data": "2026-12-18T20:24:00.000Z",
         "secao": "fornecedores",
-        "fonte": "Haleon (global)",
-        "lang": "en",
+        "fonte": "Nivea",
+        "lang": "pt",
         "peso": 2,
         "setorista": false,
         "destaque": false,
         "dedicado": false,
-        "empresa": "Haleon",
+        "empresa": "Nivea",
         "dias": 7,
-        "score": 9.743561728395061
+        "score": 8.601083564814815
+      },
+      {
+        "titulo": "Prefeitura de Botucatu conclui formação de mais de 40 gestores da pré-escola em programa do Ensina Brasil e da Fundação Bracell",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOVC1iT1dtM2lOSHNkWWM2QjYtcF95NVpMMDE0N1YyYW5VYXg3NEM1azJqU2J6NkNyRmVEX21lUmlrNkhVTU5IaTZRYm03MXdobzMxSlJMblROSHFJZU1WdHdIMGtzLW1ncUwzaHFfTVFHcVZlRU4zXzBkRWhicFVpZXNmVUNkNFlyVmZNSk5SMTY3aWp6bjZLYTBtdHFDR0RUX052ZGRVQVN4M3Y0WFVRYUdYM2ZEd2YweHNpNFFqNWNsZXI4Zk1DMW1nb2ZnR3B0dU1aR0p3SlM1SVZoT2FxY3h0cHBLbDdqQ3laQ2lzSndqUUVkVFRjUmJjbVRVY1JGRmREZlNWU2VjWE12dUNEbjR1TmE?oc=5",
+        "veiculo": "Prefeitura Municipal de Botucatu",
+        "resumo": "",
+        "data": "2026-12-18T19:57:54.000Z",
+        "secao": "fornecedores",
+        "fonte": "Bracell",
+        "lang": "pt",
+        "peso": 2,
+        "setorista": false,
+        "destaque": false,
+        "dedicado": false,
+        "empresa": "Bracell",
+        "dias": 7,
+        "score": 8.480250231481481
       },
       {
         "titulo": "3M shares technical analysis: Approaching $192.93 resistance with strong upward momentum",
@@ -2510,7 +2544,7 @@
         "dedicado": false,
         "empresa": "3M",
         "dias": 7,
-        "score": 9.65228086419753
+        "score": 8.317132947530864
       },
       {
         "titulo": "Programa de voluntariado da Bracell beneficia cerca de 19 mil pessoas em 2026",
@@ -2527,24 +2561,7 @@
         "dedicado": false,
         "empresa": "Bracell",
         "dias": 7,
-        "score": 9.628978395061727
-      },
-      {
-        "titulo": "Beiersdorf Stock And Other Eurozone Defensives With Low Debt In Focus",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc1lWTDFtWGZHYUFibXpzdFNLamw3WTctZlBJSm1uODdnTGpVQkUwUjVWS2h6QkNwQURFajV3YURwUEZNSURFUGtmdkJuYmhma3hTRVJUdWtZNDlScVUxQ0VPT1dDeGV5eXVKWm1sZlFmakRTQ1hZOUFwVkMyckljOGdZcUVYT2dEblVQbGFsRXVCOTFJWS1VNjZoYUQ5MDgxUDMzbVFXTndrU28?oc=5",
-        "veiculo": "Yahoo Finance",
-        "resumo": "",
-        "data": "2026-12-18T18:09:49.000Z",
-        "secao": "fornecedores",
-        "fonte": "Beiersdorf (global)",
-        "lang": "en",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Nivea",
-        "dias": 7,
-        "score": 9.315012345679014
+        "score": 8.293830478395062
       },
       {
         "titulo": "Brown-Forman Names Big Spaceship as U.S. Social and Creator Agency",
@@ -2561,7 +2578,7 @@
         "dedicado": false,
         "empresa": "Brown-Forman",
         "dias": 7,
-        "score": 9.248885802469136
+        "score": 7.913737885802469
       },
       {
         "titulo": "BIC: Share capital reduction by cancellation of Treasury Shares",
@@ -2578,7 +2595,7 @@
         "dedicado": false,
         "empresa": "BIC",
         "dias": 7,
-        "score": 8.922342592592592
+        "score": 7.587194675925925
       },
       {
         "titulo": "Reckitt Benckiser (LSE:RKT) Completes A Divestment Alongside Its Quarterly Update",
@@ -2595,7 +2612,7 @@
         "dedicado": false,
         "empresa": "Reckitt",
         "dias": 7,
-        "score": 8.538083333333333
+        "score": 7.202935416666667
       },
       {
         "titulo": "UK's Unite The Union Says Haleon Workers Accept Two-Year Deal With 7.5% Pay Increase",
@@ -2612,7 +2629,7 @@
         "dedicado": false,
         "empresa": "Haleon",
         "dias": 7,
-        "score": 8.043716049382716
+        "score": 6.708568132716049
       },
       {
         "titulo": "‘We couldn’t see it go away’: 4 Sisters Events expands into Cargill Room",
@@ -2629,24 +2646,7 @@
         "dedicado": false,
         "empresa": "Cargill",
         "dias": 7,
-        "score": 7.510305555555555
-      },
-      {
-        "titulo": "Porto Nacional tem vagas no Sine e três postos abertos na Cargill",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YVjk1OU5DWkpiQXFtYkpuZTJsWnZ6cUxSb2J1dmhoMUZaaUt1ai11cWo4NmE3bmMwQ2M3X3Z4cnBEQkh5a2lIcXh5MmotX0IwWXllbGVXcVh2T2hNMHh1VmJQLUt4bzJveEJCNEUzYw?oc=5",
-        "veiculo": "Surgiu",
-        "resumo": "",
-        "data": "2026-12-18T11:39:00.000Z",
-        "secao": "fornecedores",
-        "fonte": "Cargill",
-        "lang": "pt",
-        "peso": 2,
-        "setorista": false,
-        "destaque": false,
-        "dedicado": false,
-        "empresa": "Cargill",
-        "dias": 7,
-        "score": 7.505675925925926
+        "score": 6.175157638888889
       }
     ]
   }
